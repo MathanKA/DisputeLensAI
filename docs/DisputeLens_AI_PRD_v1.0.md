@@ -11,7 +11,7 @@
 **Fictional customer organization:** NovaPay
 **Data classification:** Synthetic and public data only
 **Deployment requirement:** Publicly accessible live application and GitHub repository
-**Source of Truth:** `DisputeLens_AI_3-Day_Fintech_POC.md`
+**Source of Truth:** `docs/DisputeLens_AI_Vision_v1.0.md`
 
 > Scope changes require a new PRD version. Implementation must not silently introduce features outside this document.
 

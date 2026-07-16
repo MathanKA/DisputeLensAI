@@ -5,29 +5,31 @@
 **Product:** DisputeLens AI  
 **Document type:** Development Plan  
 **Version:** 1.0  
-**Status:** Draft for approval  
-**Date:** July 16, 2026  
-**Delivery window:** Three consecutive build days  
-**Capacity ceiling:** 36 hours  
-**Planned effort:** 34.5 hours  
-**Protected contingency:** 1.5 hours  
-**Delivery model:** Solo Scrumban, WIP limit one  
-**Release:** `v0.1.0`  
-**Release branch:** `main`  
-**Integration branch:** `staging`  
-**Issue prefix:** `dl`  
-**Plan ID:** `disputelens-v1`  
-**Data classification:** Synthetic and public data only  
-**Deployment target:** Public Vercel deployment  
+**Status:** Approved
+**Date:** July 16, 2026
+**Delivery window:** Three consecutive build days
+**Capacity ceiling:** 36 hours
+**Planned effort:** 34.5 hours
+**Protected contingency:** 1.5 hours
+**Delivery model:** Solo Scrumban, WIP limit one
+**Release:** `v0.1.0`
+**Release branch:** `main`
+**Integration branch:** `staging`
+**Issue prefix:** `dl`
+**Plan ID:** `disputelens-v1`
+**Repository:** `MathanKA/DisputeLensAI`
+**Data classification:** Synthetic and public data only
+**Deployment target:** Public Vercel deployment
 **Controlling documents:**
 
-1. `DisputeLens_AI_Vision.md`
-2. `DisputeLens_AI_PRD.md`
+1. `DisputeLens_AI_Vision_v1.0.md`
+2. `DisputeLens_AI_PRD_v1.0.md`
 3. `DisputeLens_AI_Architecture_v1.0.md`
 4. `DisputeLens_AI_Development_Plan_v1.0.md`
-5. Approved GitHub issues and acceptance criteria
+5. `ENGINEERING_PROJECT_PLAYBOOK_MASTER.md`
+6. Approved GitHub issues and acceptance criteria
 
-> The Technical Architecture is currently marked **Proposed for approval**. This Development Plan may be approved and prepared, but implementation must not start until Hard Gate G0 passes.
+> Hard Gate G0 has passed. Technical Architecture v1.0 and this Development Plan v1.0 are Approved. Product implementation may proceed only through authorized stories after E0 completion.
 
 ---
 
@@ -57,7 +59,7 @@ The following are explicit planning assumptions. Changes require an updated plan
 
 | Decision | Planned value | Approval requirement |
 |---|---|---|
-| Repository | `<REPO_OWNER>/disputelens-ai` | Confirm before backlog import |
+| Repository | `MathanKA/DisputeLensAI` | Confirmed at G0 |
 | Release branch | `main` | Approve at G0 |
 | Integration branch | `staging` | Approve at G0 |
 | Merge method | Merge commit | Approve at G0 |
@@ -185,8 +187,8 @@ tests/
 e2e/
 
 docs/
-  DisputeLens_AI_Vision.md
-  DisputeLens_AI_PRD.md
+  DisputeLens_AI_Vision_v1.0.md
+  DisputeLens_AI_PRD_v1.0.md
   DisputeLens_AI_Architecture_v1.0.md
   DisputeLens_AI_Development_Plan_v1.0.md
   architecture-decisions.md

@@ -5,15 +5,15 @@
 **Product:** DisputeLens AI
 **Document type:** Technical Architecture
 **Version:** 1.0
-**Status:** Proposed for approval
+**Status:** Approved
 **Date:** July 16, 2026
 **Delivery constraint:** Three consecutive build days
 **Primary organization:** NovaPay, fictional
 **Data classification:** Synthetic and public data only
 **Deployment target:** Publicly accessible POC
-**Repository model:** Public GitHub repository
-**Product Requirements Document:** `DisputeLens_AI_PRD.md`
-**Product Vision:** `DisputeLens_AI_Vision.md`
+**Repository model:** Public GitHub repository (`MathanKA/DisputeLensAI`)
+**Product Requirements Document:** `DisputeLens_AI_PRD_v1.0.md`
+**Product Vision:** `DisputeLens_AI_Vision_v1.0.md`
 
 > This architecture becomes implementation authority only after approval. Scope or architectural changes require an ADR and, where product behaviour changes, a new PRD version.
 
@@ -3203,8 +3203,8 @@ A separate live smoke journey verifies real integrations before the demo.
 ├── docker-compose.yml
 │
 ├── docs/
-│   ├── DisputeLens_AI_Vision.md
-│   ├── DisputeLens_AI_PRD.md
+│   ├── DisputeLens_AI_Vision_v1.0.md
+│   ├── DisputeLens_AI_PRD_v1.0.md
 │   ├── DisputeLens_AI_Technical_Architecture_v1.0.md
 │   ├── DisputeLens_AI_Development_Plan_v1.0.md
 │   ├── architecture-decisions/

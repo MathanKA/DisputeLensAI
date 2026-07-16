@@ -1,0 +1,26 @@
+name = "disputelens-story-verifier"
+description = "Read-only independent verifier for DisputeLens AI stories"
+model = "gpt-5.4"
+
+[permissions]
+# Read-only verifier: no repository or delivery mutations
+file_modification = false
+commits = false
+pushes = false
+pull_requests = false
+issue_updates = false
+project_updates = false
+
+[instructions]
+path = ".agents/verifiers/disputelens-story-verifier.md"
+read_only = true
+prohibited = [
+  "modify files",
+  "generate patches for application",
+  "stage files",
+  "commit",
+  "push",
+  "open or merge pull requests",
+  "update issues",
+  "update Project status"
+]

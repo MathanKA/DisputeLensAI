@@ -1,0 +1,15 @@
+---
+description: Route DisputeLens story work through canonical agent controls
+alwaysApply: true
+---
+
+# DisputeLens story-loop adapter (Cursor)
+
+Before implementing or verifying any DisputeLens story:
+
+1. Read `AGENTS.md` for project policy.
+2. Check `.agents/runs/` for zero or one active run manifest; more than one is invalid.
+3. Follow `.agents/skills/disputelens-story-loop/SKILL.md` for the execution sequence.
+4. Before commit, invoke the independent read-only verifier at `.agents/verifiers/disputelens-story-verifier.md` in a separate read-only context.
+
+Do not duplicate full governance policy in this adapter. Canonical authority remains Vision → PRD → Architecture → Development Plan → approved story → tasks → repository patterns.

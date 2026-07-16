@@ -1,0 +1,2957 @@
+{
+  "planId": "disputelens-v1",
+  "release": "v0.1.0",
+  "milestoneTitle": "v0.1.0",
+  "projectTitle": "DisputeLens AI v0.1.0 Delivery",
+  "repository": {
+    "owner": "MathanKA",
+    "name": "DisputeLensAI",
+    "full": "MathanKA/DisputeLensAI"
+  },
+  "branchPolicy": {
+    "release": "main",
+    "integration": "staging",
+    "mergeMethod": "merge",
+    "featureBranchRetention": "retain",
+    "issuePrefix": "dl",
+    "wipLimit": 1,
+    "approvedBranchPrefixes": [
+      "feat",
+      "fix",
+      "chore",
+      "test",
+      "docs"
+    ],
+    "branchPattern": "^(feat|fix|chore|test|docs)/dl-<issue>-<slug>$"
+  },
+  "capacity": {
+    "plannedHours": 34.5,
+    "contingencyHours": 1.5,
+    "totalHours": 36
+  },
+  "workflowStatuses": [
+    "Backlog",
+    "Ready",
+    "In Progress",
+    "Verify",
+    "Done",
+    "Cut",
+    "Blocked"
+  ],
+  "workTypes": [
+    "Epic",
+    "Story",
+    "Task"
+  ],
+  "scopeValues": [
+    "mandatory",
+    "cut1",
+    "cut2",
+    "documentation"
+  ],
+  "increments": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "priorities": [
+    "P0",
+    "P1",
+    "P2"
+  ],
+  "areas": [
+    "foundation",
+    "ui",
+    "api",
+    "data",
+    "auth",
+    "ai",
+    "rag",
+    "security",
+    "quality",
+    "deployment"
+  ],
+  "labels": {
+    "management": [
+      {
+        "name": "managed:disputelens-v1",
+        "color": "0e8a16",
+        "description": "Managed by disputelens-v1 importer"
+      }
+    ],
+    "workType": [
+      {
+        "name": "type:epic",
+        "color": "5319e7",
+        "description": "Epic"
+      },
+      {
+        "name": "type:story",
+        "color": "1d76db",
+        "description": "Story"
+      },
+      {
+        "name": "type:task",
+        "color": "0052cc",
+        "description": "Task"
+      }
+    ],
+    "scope": [
+      {
+        "name": "scope:mandatory",
+        "color": "b60205",
+        "description": "Mandatory never-cut scope"
+      },
+      {
+        "name": "scope:cut1",
+        "color": "d93f0b",
+        "description": "Cut 1 (remove first)"
+      },
+      {
+        "name": "scope:cut2",
+        "color": "fbca04",
+        "description": "Cut 2 (not scheduled)"
+      },
+      {
+        "name": "scope:documentation",
+        "color": "c5def5",
+        "description": "Documentation scope"
+      }
+    ],
+    "increment": [
+      {
+        "name": "increment:a",
+        "color": "bfdadc",
+        "description": "Increment A walking skeleton"
+      },
+      {
+        "name": "increment:b",
+        "color": "bfd4f2",
+        "description": "Increment B core workflow"
+      },
+      {
+        "name": "increment:c",
+        "color": "d4c5f9",
+        "description": "Increment C governance and integration"
+      },
+      {
+        "name": "increment:d",
+        "color": "f9d0c4",
+        "description": "Increment D release hardening"
+      }
+    ],
+    "priority": [
+      {
+        "name": "priority:p0",
+        "color": "b60205",
+        "description": "P0"
+      },
+      {
+        "name": "priority:p1",
+        "color": "d93f0b",
+        "description": "P1"
+      },
+      {
+        "name": "priority:p2",
+        "color": "fbca04",
+        "description": "P2"
+      }
+    ],
+    "area": [
+      {
+        "name": "area:foundation",
+        "color": "5319e7",
+        "description": "Foundation"
+      },
+      {
+        "name": "area:ui",
+        "color": "1d76db",
+        "description": "UI"
+      },
+      {
+        "name": "area:api",
+        "color": "0052cc",
+        "description": "API"
+      },
+      {
+        "name": "area:data",
+        "color": "006b75",
+        "description": "Data"
+      },
+      {
+        "name": "area:auth",
+        "color": "0e8a16",
+        "description": "Auth"
+      },
+      {
+        "name": "area:ai",
+        "color": "b60205",
+        "description": "AI"
+      },
+      {
+        "name": "area:rag",
+        "color": "d93f0b",
+        "description": "RAG"
+      },
+      {
+        "name": "area:security",
+        "color": "e11d21",
+        "description": "Security"
+      },
+      {
+        "name": "area:quality",
+        "color": "fbca04",
+        "description": "Quality"
+      },
+      {
+        "name": "area:deployment",
+        "color": "c2e0c6",
+        "description": "Deployment"
+      }
+    ]
+  },
+  "projectFields": [
+    "Status",
+    "Work Type",
+    "Scope",
+    "Increment",
+    "Priority",
+    "Area",
+    "Estimate",
+    "PRD References",
+    "Architecture References",
+    "Plan Key"
+  ],
+  "projectViews": [
+    "Delivery Board",
+    "Backlog Table",
+    "Release Scope",
+    "Blocked and Cut",
+    "Day 1",
+    "Day 2",
+    "Day 3"
+  ],
+  "hardGates": [
+    {
+      "id": "G0",
+      "name": "Authority and architecture approval",
+      "when": "Before any implementation story.",
+      "passConditions": [
+        "Vision remains the approved product baseline.",
+        "PRD v1.0 remains Frozen for implementation.",
+        "Technical Architecture v1.0 is changed from Proposed to Approved.",
+        "Stack, provider, model configuration approach, PostgreSQL host, Vercel, branch model, merge method, and 36-hour cap are approved.",
+        "P0 never-cut scope and ordered cut-line are accepted.",
+        "Human decision authority and synthetic-data restriction are accepted.",
+        "Development Plan v1.0 is approved."
+      ],
+      "failAction": "No coding. Record unresolved decision and update the controlling document."
+    },
+    {
+      "id": "G1",
+      "name": "External platform viability",
+      "when": "End of US-1.1, no later than 4.5 elapsed build hours.",
+      "passConditions": [
+        "Databricks SQL Warehouse can execute one parameterized statement.",
+        "Unity Catalog access is available.",
+        "Databricks AI Search endpoint and required embedding endpoint can be provisioned and queried.",
+        "Credentials remain server-side.",
+        "PostgreSQL is reachable.",
+        "Google and Microsoft OAuth applications can be configured.",
+        "OpenAI tool calling and structured response access are available through the adapter.",
+        "Vercel environment can hold required server-side variables."
+      ],
+      "failAction": "Stop feature work. Document the exact limitation. A fallback requires an approved ADR and must not silently replace Databricks AI Search."
+    },
+    {
+      "id": "G2",
+      "name": "Walking skeleton",
+      "when": "End of E1, before queue and investigation depth.",
+      "passConditions": [
+        "Next.js application builds locally.",
+        "Preview deployment is reachable.",
+        "Health route verifies PostgreSQL and reports external dependency configuration without leaking secrets.",
+        "One server-side request reaches Databricks SQL.",
+        "One server-side retrieval reaches Databricks AI Search.",
+        "Deployed environment can reach PostgreSQL and Databricks.",
+        "Repository protections, CI skeleton, and signed commit flow work."
+      ],
+      "failAction": "Stop core workflow development and repair the foundation."
+    },
+    {
+      "id": "G3",
+      "name": "Core investigation workflow",
+      "when": "End of E5.",
+      "passConditions": [
+        "Authenticated NovaPay user can open a tenant-scoped duplicate-debit case.",
+        "Cross-tenant access is denied without disclosing foreign resource existence.",
+        "Investigation invokes at least four genuine controlled tools.",
+        "Transaction evidence comes from Databricks SQL.",
+        "Policy evidence comes from Databricks AI Search.",
+        "Deadline comes from deterministic code.",
+        "Recommendation passes schema, citation, grounding, amount, date, confidence, and prohibited-action validation.",
+        "Recommendation is saved only as DRAFT.",
+        "Missing critical evidence produces failure or escalation, never fabricated success."
+      ],
+      "failAction": "Stop human-workflow and evaluation feature work. Repair the failing invariant."
+    },
+    {
+      "id": "G4",
+      "name": "Integration safety and human authority",
+      "when": "End of E6 and guardrail portion of E7.",
+      "passConditions": [
+        "Only one active investigation exists per case.",
+        "Duplicate submission is blocked by UI, idempotency key, and database constraint.",
+        "Accept, override, evidence request, and escalation require authenticated human action.",
+        "Override requires a reason and preserves the original recommendation.",
+        "Audit events are append-only through application policy.",
+        "Prompt injection, unapproved tool request, arbitrary SQL attempt, invalid arguments, timeout, missing transaction, missing policy, and malformed output are tested.",
+        "Human approval cannot be bypassed."
+      ],
+      "failAction": "Stop release preparation. No demo claim of responsible AI is allowed."
+    },
+    {
+      "id": "G5",
+      "name": "Release readiness",
+      "when": "End of E8, before staging to main.",
+      "passConditions": [
+        "Frozen-lockfile install, lint, typecheck, unit/integration tests, build, Playwright critical flow, plan validation, agent-control validation, and commit-signature checks pass.",
+        "At least 15 evaluation cases exist and results are visible.",
+        "Deployed primary journey passes against the production URL.",
+        "Accessibility automated checks and manual keyboard review are recorded.",
+        "Secrets scan and synthetic-data review pass.",
+        "README, runbook, release acceptance, traceability, known limitations, architecture diagram, setup, Databricks, evaluation, test, and deployment instructions are accurate.",
+        "Rollback path is documented and rehearsed at least at the artifact or deployment level.",
+        "No P0 requirement is silently cut."
+      ],
+      "failAction": "Do not merge the release PR or tag v0.1.0."
+    }
+  ],
+  "neverCutScope": [
+    "Google authentication.",
+    "Microsoft authentication.",
+    "Tenant isolation.",
+    "Analyst and Reviewer roles.",
+    "Dispute queue and case workspace.",
+    "Databricks SQL transaction evidence.",
+    "Databricks AI Search policy retrieval.",
+    "At least four genuine function calls in the primary journey.",
+    "Deterministic deadline calculation.",
+    "Schema-validated draft recommendation.",
+    "Policy citations and grounding checks.",
+    "Human accept, override, evidence request, and escalation actions.",
+    "Append-only audit trail.",
+    "At least 15 evaluation cases and visible results.",
+    "Token and latency recording.",
+    "Public deployment and documented GitHub repository.",
+    "Synthetic and public data only.",
+    "No irreversible financial action."
+  ],
+  "cutLine": {
+    "cut1": [
+      "Reviewer return workflow depth beyond basic review visibility.",
+      "Similar resolved-case retrieval.",
+      "MLflow trace integration when PostgreSQL fallback is functioning.",
+      "Advanced token-cost chart, while raw token and cost metrics remain visible.",
+      "Detailed expandable tool trace viewer, while summarized tool evidence remains visible.",
+      "Full EXPLAIN ANALYZE before/after narrative, while required indexes and query notes remain.",
+      "Tablet-specific polish beyond a functional responsive layout."
+    ],
+    "cut2": [
+      "Full mobile optimization.",
+      "Advanced evaluation charts.",
+      "Additional dispute reasons beyond the seeded journey.",
+      "Additional organizations.",
+      "Additional policy versions.",
+      "Cached investigation replay.",
+      "Exportable audit report."
+    ]
+  },
+  "definitionOfReady": [
+    "Vision, PRD, Architecture, and Development Plan are available.",
+    "G0 has passed.",
+    "Story and child tasks are approved and open.",
+    "Acceptance criteria are observable and testable.",
+    "PRD and Architecture references are present.",
+    "Scope is classified as Mandatory, Cut 1, or Cut 2.",
+    "Dependencies and previous hard gates are complete.",
+    "Estimate fits remaining capacity.",
+    "Required schemas, APIs, fixtures, designs, and credentials are identified.",
+    "Working tree is clean.",
+    "Latest staging is synchronized.",
+    "Exact branch name is approved.",
+    "No conflicting PR exists.",
+    "Required external service is available or a controlled test double is explicitly permitted.",
+    "Exactly one valid active run manifest exists when autonomous execution is authorized."
+  ],
+  "definitionOfDone": [
+    "Every child task is complete.",
+    "Every acceptance criterion has evidence.",
+    "Focused checks pass.",
+    "Full applicable quality gate passes.",
+    "API, tool, model, and persistence boundaries are schema validated.",
+    "Tenant authorization is tested for protected work.",
+    "Accessibility evidence exists for visible UI work.",
+    "Security and dependency review is complete.",
+    "No secrets or real financial/customer data are present.",
+    "Independent verifier returns PASS and SAFE_TO_COMMIT: YES.",
+    "Commit is signed locally and verified remotely.",
+    "PR is complete and merged through the approved method.",
+    "Story and task statuses are updated.",
+    "Traceability and documentation are updated."
+  ],
+  "epics": [
+    {
+      "key": "E0",
+      "title": "Authority, Governance, and Agent Control",
+      "outcome": "The project has approved authority, a version-controlled backlog, repository governance, and a bounded agent execution model before product implementation.",
+      "estimateHours": 2,
+      "priority": "P0",
+      "scope": "mandatory",
+      "increment": "A",
+      "area": "foundation",
+      "dependencies": [],
+      "prdReferences": [],
+      "architectureReferences": [
+        "Architecture Section 30",
+        "Architecture Section 31",
+        "Architecture Section 33",
+        "Architecture Section 37"
+      ],
+      "stories": [
+        {
+          "key": "US-0.1",
+          "title": "Approve baseline and bootstrap delivery controls",
+          "outcome": "As the engineering owner, I need a controlled repository and approved planning baseline so that implementation is traceable and cannot silently exceed scope.",
+          "estimateHours": 2,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "A",
+          "area": "foundation",
+          "dependencies": [],
+          "parentEpicKey": "E0",
+          "suggestedBranch": "chore/dl-<issue>-bootstrap-delivery-controls",
+          "prdReferences": [],
+          "architectureReferences": [
+            "Architecture Section 30",
+            "Architecture Section 31",
+            "Architecture Section 33",
+            "Architecture Section 37"
+          ],
+          "acceptanceCriteria": [
+            "G0 decisions are explicitly recorded.",
+            "Architecture status is Approved before implementation starts.",
+            "Plan validation detects duplicate keys, dependency cycles, and estimate mismatch.",
+            "WIP one, one story per branch and PR, signed commits, and independent verification are repository policy.",
+            "Autonomy is disabled unless exactly one valid active run manifest exists.",
+            "No product implementation is introduced by this story."
+          ],
+          "tasks": [
+            {
+              "key": "T-0.1.1",
+              "title": "Resolve and record architecture exit decisions, repository constants, branch policy, merge method, capacity, model configuration approach, and cut-line",
+              "outcome": "Resolve and record architecture exit decisions, repository constants, branch policy, merge method, capacity, model configuration approach, and cut-line",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "foundation",
+              "dependencies": [],
+              "parentStoryKey": "US-0.1",
+              "prdReferences": [],
+              "architectureReferences": [
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 33",
+                "Architecture Section 37"
+              ]
+            },
+            {
+              "key": "T-0.1.2",
+              "title": "Add controlling documents, ADR index, traceability skeleton, release acceptance skeleton, and runbook skeleton under docs/",
+              "outcome": "Add controlling documents, ADR index, traceability skeleton, release acceptance skeleton, and runbook skeleton under docs/",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "foundation",
+              "dependencies": [],
+              "parentStoryKey": "US-0.1",
+              "prdReferences": [],
+              "architectureReferences": [
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 33",
+                "Architecture Section 37"
+              ]
+            },
+            {
+              "key": "T-0.1.3",
+              "title": "Create plan-as-code schema, managed issue keys, importer dry-run, Project fields, labels, milestone, and views",
+              "outcome": "Create plan-as-code schema, managed issue keys, importer dry-run, Project fields, labels, milestone, and views",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "foundation",
+              "dependencies": [],
+              "parentStoryKey": "US-0.1",
+              "prdReferences": [],
+              "architectureReferences": [
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 33",
+                "Architecture Section 37"
+              ]
+            },
+            {
+              "key": "T-0.1.4",
+              "title": "Add AGENTS.md, canonical story-loop skill, read-only verifier, Cursor adapter, Codex adapter, PR template, and validation script skeleton",
+              "outcome": "Add AGENTS.md, canonical story-loop skill, read-only verifier, Cursor adapter, Codex adapter, PR template, and validation script skeleton",
+              "estimateHours": 0.7,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "foundation",
+              "dependencies": [],
+              "parentStoryKey": "US-0.1",
+              "prdReferences": [],
+              "architectureReferences": [
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 33",
+                "Architecture Section 37"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E1",
+      "title": "External Capability Validation and Walking Skeleton",
+      "outcome": "The riskiest external integrations are proven before feature depth.",
+      "estimateHours": 4,
+      "priority": "P0",
+      "scope": "mandatory",
+      "increment": "A",
+      "area": "foundation",
+      "dependencies": [
+        "E0"
+      ],
+      "prdReferences": [
+        "PRD Section 18",
+        "PRD Section 19",
+        "PRD Section 21",
+        "PRD Section 27",
+        "PRD Section 30",
+        "PRD Section 31"
+      ],
+      "architectureReferences": [
+        "Architecture Section 4",
+        "Architecture Section 12",
+        "Architecture Section 13",
+        "Architecture Section 31",
+        "Architecture Section 32",
+        "ADR-002",
+        "ADR-003",
+        "ADR-005",
+        "ADR-006"
+      ],
+      "stories": [
+        {
+          "key": "US-1.1",
+          "title": "Validate required providers and credentials",
+          "outcome": "As an engineering owner, I need evidence that every mandatory external platform is available so that the project does not build against an invalid assumption.",
+          "estimateHours": 2.5,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "A",
+          "area": "foundation",
+          "dependencies": [
+            "US-0.1"
+          ],
+          "parentEpicKey": "E1",
+          "suggestedBranch": "chore/dl-<issue>-validate-external-platforms",
+          "prdReferences": [
+            "PRD Section 18",
+            "PRD Section 19",
+            "PRD Section 21",
+            "PRD Section 27",
+            "PRD Section 30",
+            "PRD Section 31"
+          ],
+          "architectureReferences": [
+            "Architecture Section 4",
+            "Architecture Section 12",
+            "Architecture Section 13",
+            "Architecture Section 31",
+            "Architecture Section 32",
+            "ADR-002",
+            "ADR-003",
+            "ADR-005",
+            "ADR-006"
+          ],
+          "acceptanceCriteria": [
+            "G1 pass conditions have evidence.",
+            "No credential is exposed to browser code, logs, fixtures, or repository history.",
+            "AI Search is not silently replaced by another vector database.",
+            "Databricks query and AI Search responses pass runtime schema validation.",
+            "Model identifier is environment-configured and supported by the selected API account."
+          ],
+          "tasks": [
+            {
+              "key": "T-1.1.1",
+              "title": "Create typed environment schema and .env.example without secrets",
+              "outcome": "Create typed environment schema and .env.example without secrets",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "foundation",
+              "dependencies": [],
+              "parentStoryKey": "US-1.1",
+              "prdReferences": [
+                "PRD Section 18",
+                "PRD Section 19",
+                "PRD Section 21",
+                "PRD Section 27",
+                "PRD Section 30",
+                "PRD Section 31"
+              ],
+              "architectureReferences": [
+                "Architecture Section 4",
+                "Architecture Section 12",
+                "Architecture Section 13",
+                "Architecture Section 31",
+                "Architecture Section 32",
+                "ADR-002",
+                "ADR-003",
+                "ADR-005",
+                "ADR-006"
+              ]
+            },
+            {
+              "key": "T-1.1.2",
+              "title": "Validate Neon PostgreSQL connectivity and migration permissions",
+              "outcome": "Validate Neon PostgreSQL connectivity and migration permissions",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "foundation",
+              "dependencies": [],
+              "parentStoryKey": "US-1.1",
+              "prdReferences": [
+                "PRD Section 18",
+                "PRD Section 19",
+                "PRD Section 21",
+                "PRD Section 27",
+                "PRD Section 30",
+                "PRD Section 31"
+              ],
+              "architectureReferences": [
+                "Architecture Section 4",
+                "Architecture Section 12",
+                "Architecture Section 13",
+                "Architecture Section 31",
+                "Architecture Section 32",
+                "ADR-002",
+                "ADR-003",
+                "ADR-005",
+                "ADR-006"
+              ]
+            },
+            {
+              "key": "T-1.1.3",
+              "title": "Execute one parameterized Databricks SQL statement through a minimal server adapter",
+              "outcome": "Execute one parameterized Databricks SQL statement through a minimal server adapter",
+              "estimateHours": 0.6,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "foundation",
+              "dependencies": [],
+              "parentStoryKey": "US-1.1",
+              "prdReferences": [
+                "PRD Section 18",
+                "PRD Section 19",
+                "PRD Section 21",
+                "PRD Section 27",
+                "PRD Section 30",
+                "PRD Section 31"
+              ],
+              "architectureReferences": [
+                "Architecture Section 4",
+                "Architecture Section 12",
+                "Architecture Section 13",
+                "Architecture Section 31",
+                "Architecture Section 32",
+                "ADR-002",
+                "ADR-003",
+                "ADR-005",
+                "ADR-006"
+              ]
+            },
+            {
+              "key": "T-1.1.4",
+              "title": "Provision or validate Unity Catalog, embedding endpoint, AI Search endpoint, and one searchable test chunk",
+              "outcome": "Provision or validate Unity Catalog, embedding endpoint, AI Search endpoint, and one searchable test chunk",
+              "estimateHours": 0.8,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "foundation",
+              "dependencies": [],
+              "parentStoryKey": "US-1.1",
+              "prdReferences": [
+                "PRD Section 18",
+                "PRD Section 19",
+                "PRD Section 21",
+                "PRD Section 27",
+                "PRD Section 30",
+                "PRD Section 31"
+              ],
+              "architectureReferences": [
+                "Architecture Section 4",
+                "Architecture Section 12",
+                "Architecture Section 13",
+                "Architecture Section 31",
+                "Architecture Section 32",
+                "ADR-002",
+                "ADR-003",
+                "ADR-005",
+                "ADR-006"
+              ]
+            },
+            {
+              "key": "T-1.1.5",
+              "title": "Validate Google, Microsoft, OpenAI, GitHub, and Vercel configuration feasibility, recording limitations and evidence",
+              "outcome": "Validate Google, Microsoft, OpenAI, GitHub, and Vercel configuration feasibility, recording limitations and evidence",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "foundation",
+              "dependencies": [],
+              "parentStoryKey": "US-1.1",
+              "prdReferences": [
+                "PRD Section 18",
+                "PRD Section 19",
+                "PRD Section 21",
+                "PRD Section 27",
+                "PRD Section 30",
+                "PRD Section 31"
+              ],
+              "architectureReferences": [
+                "Architecture Section 4",
+                "Architecture Section 12",
+                "Architecture Section 13",
+                "Architecture Section 31",
+                "Architecture Section 32",
+                "ADR-002",
+                "ADR-003",
+                "ADR-005",
+                "ADR-006"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "US-1.2",
+          "title": "Deploy the application walking skeleton",
+          "outcome": "As an evaluator, I need a deployed application shell with health evidence so that the complete delivery path is proven early.",
+          "estimateHours": 1.5,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "A",
+          "area": "deployment",
+          "dependencies": [
+            "US-1.1"
+          ],
+          "parentEpicKey": "E1",
+          "suggestedBranch": "feat/dl-<issue>-deploy-walking-skeleton",
+          "prdReferences": [
+            "PRD Section 30",
+            "PRD Section 31"
+          ],
+          "architectureReferences": [
+            "Architecture Section 29",
+            "Architecture Section 30",
+            "Architecture Section 31",
+            "Architecture Section 32"
+          ],
+          "acceptanceCriteria": [
+            "Production build succeeds from a frozen-lockfile install.",
+            "Preview deployment is publicly reachable.",
+            "Health response does not expose credentials or raw vendor errors.",
+            "Deployed server reaches PostgreSQL and Databricks.",
+            "G2 passes before E2 begins."
+          ],
+          "tasks": [
+            {
+              "key": "T-1.2.1",
+              "title": "Bootstrap Next.js, React, TypeScript, Tailwind, lint, formatting, test, and build scripts with pinned runtime and pnpm version",
+              "outcome": "Bootstrap Next.js, React, TypeScript, Tailwind, lint, formatting, test, and build scripts with pinned runtime and pnpm version",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "deployment",
+              "dependencies": [],
+              "parentStoryKey": "US-1.2",
+              "prdReferences": [
+                "PRD Section 30",
+                "PRD Section 31"
+              ],
+              "architectureReferences": [
+                "Architecture Section 29",
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 32"
+              ]
+            },
+            {
+              "key": "T-1.2.2",
+              "title": "Add modular folders, dependency-boundary rules, typed API envelope, logger, error taxonomy, and request correlation ID",
+              "outcome": "Add modular folders, dependency-boundary rules, typed API envelope, logger, error taxonomy, and request correlation ID",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "deployment",
+              "dependencies": [],
+              "parentStoryKey": "US-1.2",
+              "prdReferences": [
+                "PRD Section 30",
+                "PRD Section 31"
+              ],
+              "architectureReferences": [
+                "Architecture Section 29",
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 32"
+              ]
+            },
+            {
+              "key": "T-1.2.3",
+              "title": "Add /api/health with safe Postgres, Databricks, OpenAI configuration status and no secret leakage",
+              "outcome": "Add /api/health with safe Postgres, Databricks, OpenAI configuration status and no secret leakage",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "deployment",
+              "dependencies": [],
+              "parentStoryKey": "US-1.2",
+              "prdReferences": [
+                "PRD Section 30",
+                "PRD Section 31"
+              ],
+              "architectureReferences": [
+                "Architecture Section 29",
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 32"
+              ]
+            },
+            {
+              "key": "T-1.2.4",
+              "title": "Configure Vercel preview deployment and confirm deployed server reachability to PostgreSQL and Databricks",
+              "outcome": "Configure Vercel preview deployment and confirm deployed server reachability to PostgreSQL and Databricks",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "A",
+              "area": "deployment",
+              "dependencies": [],
+              "parentStoryKey": "US-1.2",
+              "prdReferences": [
+                "PRD Section 30",
+                "PRD Section 31"
+              ],
+              "architectureReferences": [
+                "Architecture Section 29",
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 32"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E2",
+      "title": "Application Foundation and PostgreSQL Operational Model",
+      "outcome": "Operational state, workflows, constraints, and tenant-first data access exist behind typed application services.",
+      "estimateHours": 4,
+      "priority": "P0",
+      "scope": "mandatory",
+      "increment": "B",
+      "area": "data",
+      "dependencies": [
+        "E1"
+      ],
+      "prdReferences": [
+        "PRD Section 9",
+        "PRD Section 11.2",
+        "PRD Section 11.3",
+        "PRD Section 11.4",
+        "PRD Section 11.9",
+        "PRD Section 17.4",
+        "PRD Section 19",
+        "PRD Section 22"
+      ],
+      "architectureReferences": [
+        "Architecture Section 9",
+        "Architecture Section 10",
+        "Architecture Section 11",
+        "Architecture Section 22",
+        "Architecture Section 23",
+        "ADR-001",
+        "ADR-002"
+      ],
+      "stories": [
+        {
+          "key": "US-2.1",
+          "title": "Implement operational schema, migrations, and seed data",
+          "outcome": "As the application, I need transactional operational state so that authentication, disputes, investigations, recommendations, decisions, and audit history remain consistent.",
+          "estimateHours": 2,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "B",
+          "area": "data",
+          "dependencies": [
+            "US-1.2"
+          ],
+          "parentEpicKey": "E2",
+          "suggestedBranch": "feat/dl-<issue>-create-operational-data-model",
+          "prdReferences": [
+            "PRD Section 9",
+            "PRD Section 11.2",
+            "PRD Section 11.3",
+            "PRD Section 11.4",
+            "PRD Section 11.9",
+            "PRD Section 22"
+          ],
+          "architectureReferences": [
+            "Architecture Section 9",
+            "Architecture Section 10",
+            "Architecture Section 11",
+            "Architecture Section 22",
+            "Architecture Section 23",
+            "ADR-001",
+            "ADR-002"
+          ],
+          "acceptanceCriteria": [
+            "Migration applies to local and hosted PostgreSQL.",
+            "Seed is deterministic and repeatable.",
+            "One active investigation per case is enforced at database level.",
+            "Audit records have no application update or delete path.",
+            "No real names, payment identifiers, financial accounts, or customer data are used."
+          ],
+          "tasks": [
+            {
+              "key": "T-2.1.1",
+              "title": "Model Auth.js entities, organizations, memberships, roles, dispute cases, investigation runs, tool executions, recommendations, citations, human decisions, and audit events in Prisma",
+              "outcome": "Model Auth.js entities, organizations, memberships, roles, dispute cases, investigation runs, tool executions, recommendations, citations, human decisions, and audit events in Prisma",
+              "estimateHours": 0.8,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "data",
+              "dependencies": [],
+              "parentStoryKey": "US-2.1",
+              "prdReferences": [
+                "PRD Section 9",
+                "PRD Section 11.2",
+                "PRD Section 11.3",
+                "PRD Section 11.4",
+                "PRD Section 11.9",
+                "PRD Section 22"
+              ],
+              "architectureReferences": [
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 11",
+                "Architecture Section 22",
+                "Architecture Section 23",
+                "ADR-001",
+                "ADR-002"
+              ]
+            },
+            {
+              "key": "T-2.1.2",
+              "title": "Add enums, foreign keys, uniqueness, case versioning, idempotency key, money-in-minor-units, and one-active-investigation partial constraint",
+              "outcome": "Add enums, foreign keys, uniqueness, case versioning, idempotency key, money-in-minor-units, and one-active-investigation partial constraint",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "data",
+              "dependencies": [],
+              "parentStoryKey": "US-2.1",
+              "prdReferences": [
+                "PRD Section 9",
+                "PRD Section 11.2",
+                "PRD Section 11.3",
+                "PRD Section 11.4",
+                "PRD Section 11.9",
+                "PRD Section 22"
+              ],
+              "architectureReferences": [
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 11",
+                "Architecture Section 22",
+                "Architecture Section 23",
+                "ADR-001",
+                "ADR-002"
+              ]
+            },
+            {
+              "key": "T-2.1.3",
+              "title": "Add tenant-first indexes, cursor ordering indexes, migrations, and rollback notes",
+              "outcome": "Add tenant-first indexes, cursor ordering indexes, migrations, and rollback notes",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "data",
+              "dependencies": [],
+              "parentStoryKey": "US-2.1",
+              "prdReferences": [
+                "PRD Section 9",
+                "PRD Section 11.2",
+                "PRD Section 11.3",
+                "PRD Section 11.4",
+                "PRD Section 11.9",
+                "PRD Section 22"
+              ],
+              "architectureReferences": [
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 11",
+                "Architecture Section 22",
+                "Architecture Section 23",
+                "ADR-001",
+                "ADR-002"
+              ]
+            },
+            {
+              "key": "T-2.1.4",
+              "title": "Seed NovaPay, Analyst and Reviewer memberships, queue cases, and the deterministic duplicate-debit demo case",
+              "outcome": "Seed NovaPay, Analyst and Reviewer memberships, queue cases, and the deterministic duplicate-debit demo case",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "data",
+              "dependencies": [],
+              "parentStoryKey": "US-2.1",
+              "prdReferences": [
+                "PRD Section 9",
+                "PRD Section 11.2",
+                "PRD Section 11.3",
+                "PRD Section 11.4",
+                "PRD Section 11.9",
+                "PRD Section 22"
+              ],
+              "architectureReferences": [
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 11",
+                "Architecture Section 22",
+                "Architecture Section 23",
+                "ADR-001",
+                "ADR-002"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "US-2.2",
+          "title": "Implement typed case and workflow application services",
+          "outcome": "As an authenticated product user, I need stable server contracts for queue and case retrieval so that the UI never accesses infrastructure directly.",
+          "estimateHours": 2,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "B",
+          "area": "api",
+          "dependencies": [
+            "US-2.1"
+          ],
+          "parentEpicKey": "E2",
+          "suggestedBranch": "feat/dl-<issue>-implement-case-services",
+          "prdReferences": [
+            "PRD Section 11.2",
+            "PRD Section 17.4",
+            "PRD Section 19"
+          ],
+          "architectureReferences": [
+            "Architecture Section 9",
+            "Architecture Section 10",
+            "Architecture Section 11"
+          ],
+          "acceptanceCriteria": [
+            "Every case query requires server-created TenantContext.",
+            "Foreign case access returns a non-enumerating authorization or not-found response according to policy.",
+            "Search, sorting, and cursor pagination are deterministic.",
+            "APIs return typed success and failure envelopes with request IDs.",
+            "No UI module imports Prisma or vendor clients."
+          ],
+          "tasks": [
+            {
+              "key": "T-2.2.1",
+              "title": "Create domain types, Zod request/response schemas, repository ports, clock and ID ports, and typed errors",
+              "outcome": "Create domain types, Zod request/response schemas, repository ports, clock and ID ports, and typed errors",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "api",
+              "dependencies": [],
+              "parentStoryKey": "US-2.2",
+              "prdReferences": [
+                "PRD Section 11.2",
+                "PRD Section 17.4",
+                "PRD Section 19"
+              ],
+              "architectureReferences": [
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 11"
+              ]
+            },
+            {
+              "key": "T-2.2.2",
+              "title": "Implement tenant-scoped queue query with search, filters, stable sorting, cursor pagination, bounded page size, and selected fields",
+              "outcome": "Implement tenant-scoped queue query with search, filters, stable sorting, cursor pagination, bounded page size, and selected fields",
+              "estimateHours": 0.7,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "api",
+              "dependencies": [],
+              "parentStoryKey": "US-2.2",
+              "prdReferences": [
+                "PRD Section 11.2",
+                "PRD Section 17.4",
+                "PRD Section 19"
+              ],
+              "architectureReferences": [
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 11"
+              ]
+            },
+            {
+              "key": "T-2.2.3",
+              "title": "Implement case workspace query with latest investigation, recommendation, decision, and bounded audit history",
+              "outcome": "Implement case workspace query with latest investigation, recommendation, decision, and bounded audit history",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "api",
+              "dependencies": [],
+              "parentStoryKey": "US-2.2",
+              "prdReferences": [
+                "PRD Section 11.2",
+                "PRD Section 17.4",
+                "PRD Section 19"
+              ],
+              "architectureReferences": [
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 11"
+              ]
+            },
+            {
+              "key": "T-2.2.4",
+              "title": "Add unit and integration tests for pagination, tenant filters, not-found semantics, indexes, and N+1 avoidance",
+              "outcome": "Add unit and integration tests for pagination, tenant filters, not-found semantics, indexes, and N+1 avoidance",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "api",
+              "dependencies": [],
+              "parentStoryKey": "US-2.2",
+              "prdReferences": [
+                "PRD Section 11.2",
+                "PRD Section 17.4",
+                "PRD Section 19"
+              ],
+              "architectureReferences": [
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E3",
+      "title": "Authentication, Tenant Isolation, and Core Experience",
+      "outcome": "Google and Microsoft users receive role-aware, tenant-scoped access to a polished queue and case workspace.",
+      "estimateHours": 6,
+      "priority": "P0",
+      "scope": "mandatory",
+      "increment": "B",
+      "area": "auth",
+      "dependencies": [
+        "E2"
+      ],
+      "prdReferences": [
+        "FR-AUTH-01 to FR-AUTH-09",
+        "FR-QUEUE-01 to FR-QUEUE-08",
+        "FR-DASH-01 to FR-DASH-03",
+        "FR-CASE-01 to FR-CASE-10"
+      ],
+      "architectureReferences": [
+        "Architecture Section 8",
+        "Architecture Section 9",
+        "Architecture Section 10",
+        "Architecture Section 27",
+        "ADR-006"
+      ],
+      "stories": [
+        {
+          "key": "US-3.1",
+          "title": "Deliver federated authentication, membership, RBAC, and route protection",
+          "outcome": "As a NovaPay Analyst or Reviewer, I need secure federated sign-in and server-resolved authorization so that protected data and actions are tenant and role scoped.",
+          "estimateHours": 3,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "B",
+          "area": "auth",
+          "dependencies": [
+            "US-2.1",
+            "US-2.2"
+          ],
+          "parentEpicKey": "E3",
+          "suggestedBranch": "feat/dl-<issue>-implement-auth-and-tenant-policy",
+          "prdReferences": [
+            "FR-AUTH-01 to FR-AUTH-09"
+          ],
+          "architectureReferences": [
+            "Architecture Section 8",
+            "Architecture Section 9",
+            "Architecture Section 10",
+            "Architecture Section 27",
+            "ADR-006"
+          ],
+          "acceptanceCriteria": [
+            "Google and Microsoft sign-in complete successfully in the deployed environment.",
+            "Users without active NovaPay membership are blocked.",
+            "Client-provided organization identifiers are ignored as authority.",
+            "Protected pages and APIs reject unauthenticated requests.",
+            "Cross-tenant attempts create sanitized security audit events.",
+            "The product is described as OAuth/OIDC federation, not SAML SSO."
+          ],
+          "tasks": [
+            {
+              "key": "T-3.1.1",
+              "title": "Configure Auth.js database sessions and Prisma adapter",
+              "outcome": "Configure Auth.js database sessions and Prisma adapter",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "auth",
+              "dependencies": [],
+              "parentStoryKey": "US-3.1",
+              "prdReferences": [
+                "FR-AUTH-01 to FR-AUTH-09"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 27",
+                "ADR-006"
+              ]
+            },
+            {
+              "key": "T-3.1.2",
+              "title": "Configure Google and Microsoft Entra ID providers, callbacks, error routing, sign-out, and secure cookie settings",
+              "outcome": "Configure Google and Microsoft Entra ID providers, callbacks, error routing, sign-out, and secure cookie settings",
+              "estimateHours": 0.8,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "auth",
+              "dependencies": [],
+              "parentStoryKey": "US-3.1",
+              "prdReferences": [
+                "FR-AUTH-01 to FR-AUTH-09"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 27",
+                "ADR-006"
+              ]
+            },
+            {
+              "key": "T-3.1.3",
+              "title": "Resolve active organization membership and role server-side into TenantContext",
+              "outcome": "Resolve active organization membership and role server-side into TenantContext",
+              "estimateHours": 0.6,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "auth",
+              "dependencies": [],
+              "parentStoryKey": "US-3.1",
+              "prdReferences": [
+                "FR-AUTH-01 to FR-AUTH-09"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 27",
+                "ADR-006"
+              ]
+            },
+            {
+              "key": "T-3.1.4",
+              "title": "Implement capability-based authorization for case, investigation, decision, review, evaluation, and trace actions",
+              "outcome": "Implement capability-based authorization for case, investigation, decision, review, evaluation, and trace actions",
+              "estimateHours": 0.6,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "auth",
+              "dependencies": [],
+              "parentStoryKey": "US-3.1",
+              "prdReferences": [
+                "FR-AUTH-01 to FR-AUTH-09"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 27",
+                "ADR-006"
+              ]
+            },
+            {
+              "key": "T-3.1.5",
+              "title": "Add tests for unauthenticated access, inactive membership, Analyst and Reviewer permissions, cross-tenant denial, session expiry, and audit events",
+              "outcome": "Add tests for unauthenticated access, inactive membership, Analyst and Reviewer permissions, cross-tenant denial, session expiry, and audit events",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "auth",
+              "dependencies": [],
+              "parentStoryKey": "US-3.1",
+              "prdReferences": [
+                "FR-AUTH-01 to FR-AUTH-09"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 10",
+                "Architecture Section 27",
+                "ADR-006"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "US-3.2",
+          "title": "Deliver sign-in, dashboard, queue, and case workspace",
+          "outcome": "As a dispute analyst, I need a clear, fast, accessible workspace so that I can find a case, understand its context, and initiate an investigation.",
+          "estimateHours": 3,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "B",
+          "area": "ui",
+          "dependencies": [
+            "US-3.1",
+            "US-2.2"
+          ],
+          "parentEpicKey": "E3",
+          "suggestedBranch": "feat/dl-<issue>-deliver-core-dispute-experience",
+          "prdReferences": [
+            "FR-QUEUE-01 to FR-QUEUE-08",
+            "FR-DASH-01 to FR-DASH-03",
+            "FR-CASE-01 to FR-CASE-10"
+          ],
+          "architectureReferences": [
+            "Architecture Section 8",
+            "Architecture Section 9",
+            "Architecture Section 27",
+            "Architecture Section 28"
+          ],
+          "acceptanceCriteria": [
+            "Queue URL preserves search, filters, sort, and cursor state.",
+            "A seeded case opens from the queue.",
+            "Stored facts, policy sources, AI interpretation, human action, and audit history are visually distinct.",
+            "Loading appears within 300 ms for asynchronous UI operations.",
+            "Required controls have accessible names and keyboard operation.",
+            "Basic mobile layout remains functional, with desktop prioritized."
+          ],
+          "tasks": [
+            {
+              "key": "T-3.2.1",
+              "title": "Build sign-in screen with provider actions, synthetic-data notice, loading, callback failure, unauthorized, and session-expiry states",
+              "outcome": "Build sign-in screen with provider actions, synthetic-data notice, loading, callback failure, unauthorized, and session-expiry states",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-3.2",
+              "prdReferences": [
+                "FR-QUEUE-01 to FR-QUEUE-08",
+                "FR-DASH-01 to FR-DASH-03",
+                "FR-CASE-01 to FR-CASE-10"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            },
+            {
+              "key": "T-3.2.2",
+              "title": "Build dashboard summary cards linked to filtered queue states",
+              "outcome": "Build dashboard summary cards linked to filtered queue states",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-3.2",
+              "prdReferences": [
+                "FR-QUEUE-01 to FR-QUEUE-08",
+                "FR-DASH-01 to FR-DASH-03",
+                "FR-CASE-01 to FR-CASE-10"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            },
+            {
+              "key": "T-3.2.3",
+              "title": "Build server-backed queue with search, filters, sorting, cursor pagination, deadline and status indicators, loading, empty, no-results, and error states",
+              "outcome": "Build server-backed queue with search, filters, sorting, cursor pagination, deadline and status indicators, loading, empty, no-results, and error states",
+              "estimateHours": 0.9,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-3.2",
+              "prdReferences": [
+                "FR-QUEUE-01 to FR-QUEUE-08",
+                "FR-DASH-01 to FR-DASH-03",
+                "FR-CASE-01 to FR-CASE-10"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            },
+            {
+              "key": "T-3.2.4",
+              "title": "Build case workspace with claim, transaction placeholder, timeline area, customer history, deadline, evidence, investigation state, recommendation area, decision controls, and audit timeline",
+              "outcome": "Build case workspace with claim, transaction placeholder, timeline area, customer history, deadline, evidence, investigation state, recommendation area, decision controls, and audit timeline",
+              "estimateHours": 0.9,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-3.2",
+              "prdReferences": [
+                "FR-QUEUE-01 to FR-QUEUE-08",
+                "FR-DASH-01 to FR-DASH-03",
+                "FR-CASE-01 to FR-CASE-10"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            },
+            {
+              "key": "T-3.2.5",
+              "title": "Add component tests, semantic structure, keyboard interaction, visible focus, live status regions, responsive stacking, and reduced-motion behaviour",
+              "outcome": "Add component tests, semantic structure, keyboard interaction, visible focus, live status regions, responsive stacking, and reduced-motion behaviour",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-3.2",
+              "prdReferences": [
+                "FR-QUEUE-01 to FR-QUEUE-08",
+                "FR-DASH-01 to FR-DASH-03",
+                "FR-CASE-01 to FR-CASE-10"
+              ],
+              "architectureReferences": [
+                "Architecture Section 8",
+                "Architecture Section 9",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E4",
+      "title": "Databricks Analytical Data and Policy RAG",
+      "outcome": "Synthetic transaction evidence and policy knowledge are reproducibly loaded, queried, retrieved, and cited through Databricks.",
+      "estimateHours": 5,
+      "priority": "P0",
+      "scope": "mandatory",
+      "increment": "B",
+      "area": "data",
+      "dependencies": [
+        "E1"
+      ],
+      "prdReferences": [
+        "PRD Section 11.6",
+        "PRD Section 12",
+        "PRD Section 17.1",
+        "PRD Section 17.2",
+        "PRD Section 17.3",
+        "PRD Section 17.4",
+        "PRD Section 17.5",
+        "PRD Section 18"
+      ],
+      "architectureReferences": [
+        "Architecture Section 12",
+        "Architecture Section 15",
+        "Architecture Section 16",
+        "ADR-002",
+        "ADR-005"
+      ],
+      "stories": [
+        {
+          "key": "US-4.1",
+          "title": "Build reproducible synthetic analytical data and SQL tools",
+          "outcome": "As the investigation system, I need trusted transaction, event, customer, merchant, and historical dispute evidence from Databricks so that factual claims are grounded.",
+          "estimateHours": 3,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "B",
+          "area": "data",
+          "dependencies": [
+            "US-1.1"
+          ],
+          "parentEpicKey": "E4",
+          "suggestedBranch": "feat/dl-<issue>-build-databricks-transaction-data",
+          "prdReferences": [
+            "PRD Section 11.6",
+            "PRD Section 12",
+            "PRD Section 17.1",
+            "PRD Section 17.5",
+            "PRD Section 18"
+          ],
+          "architectureReferences": [
+            "Architecture Section 12",
+            "Architecture Section 15",
+            "Architecture Section 16",
+            "ADR-002",
+            "ADR-005"
+          ],
+          "acceptanceCriteria": [
+            "Required Delta tables exist and contain synthetic NovaPay data.",
+            "Seeded dispute maps to deterministic transaction and timeline evidence.",
+            "The LLM cannot construct SQL or supply tenant authority.",
+            "Query outputs are runtime validated and bounded.",
+            "Dates and amounts originate from stored data."
+          ],
+          "tasks": [
+            {
+              "key": "T-4.1.1",
+              "title": "Create deterministic Python/PySpark synthetic-data generator for minimum viable dataset and seeded duplicate-debit scenario",
+              "outcome": "Create deterministic Python/PySpark synthetic-data generator for minimum viable dataset and seeded duplicate-debit scenario",
+              "estimateHours": 0.7,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "data",
+              "dependencies": [],
+              "parentStoryKey": "US-4.1",
+              "prdReferences": [
+                "PRD Section 11.6",
+                "PRD Section 12",
+                "PRD Section 17.1",
+                "PRD Section 17.5",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 12",
+                "Architecture Section 15",
+                "Architecture Section 16",
+                "ADR-002",
+                "ADR-005"
+              ]
+            },
+            {
+              "key": "T-4.1.2",
+              "title": "Create Unity Catalog schemas and Delta tables for transactions, events, customers, merchants, historical disputes, policies, chunks, and evaluation cases",
+              "outcome": "Create Unity Catalog schemas and Delta tables for transactions, events, customers, merchants, historical disputes, policies, chunks, and evaluation cases",
+              "estimateHours": 0.6,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "data",
+              "dependencies": [],
+              "parentStoryKey": "US-4.1",
+              "prdReferences": [
+                "PRD Section 11.6",
+                "PRD Section 12",
+                "PRD Section 17.1",
+                "PRD Section 17.5",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 12",
+                "Architecture Section 15",
+                "Architecture Section 16",
+                "ADR-002",
+                "ADR-005"
+              ]
+            },
+            {
+              "key": "T-4.1.3",
+              "title": "Normalize, validate, write, and document dataset generation, rerun, and cleanup notebooks or scripts",
+              "outcome": "Normalize, validate, write, and document dataset generation, rerun, and cleanup notebooks or scripts",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "data",
+              "dependencies": [],
+              "parentStoryKey": "US-4.1",
+              "prdReferences": [
+                "PRD Section 11.6",
+                "PRD Section 12",
+                "PRD Section 17.1",
+                "PRD Section 17.5",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 12",
+                "Architecture Section 15",
+                "Architecture Section 16",
+                "ADR-002",
+                "ADR-005"
+              ]
+            },
+            {
+              "key": "T-4.1.4",
+              "title": "Implement predefined, parameterized Databricks SQL adapter and tools for transaction, timeline, and customer dispute history",
+              "outcome": "Implement predefined, parameterized Databricks SQL adapter and tools for transaction, timeline, and customer dispute history",
+              "estimateHours": 0.8,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "data",
+              "dependencies": [],
+              "parentStoryKey": "US-4.1",
+              "prdReferences": [
+                "PRD Section 11.6",
+                "PRD Section 12",
+                "PRD Section 17.1",
+                "PRD Section 17.5",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 12",
+                "Architecture Section 15",
+                "Architecture Section 16",
+                "ADR-002",
+                "ADR-005"
+              ]
+            },
+            {
+              "key": "T-4.1.5",
+              "title": "Add schema, tenant, row-limit, chronological ordering, timeout, fixture-adapter, and live smoke tests",
+              "outcome": "Add schema, tenant, row-limit, chronological ordering, timeout, fixture-adapter, and live smoke tests",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "data",
+              "dependencies": [],
+              "parentStoryKey": "US-4.1",
+              "prdReferences": [
+                "PRD Section 11.6",
+                "PRD Section 12",
+                "PRD Section 17.1",
+                "PRD Section 17.5",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 12",
+                "Architecture Section 15",
+                "Architecture Section 16",
+                "ADR-002",
+                "ADR-005"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "US-4.2",
+          "title": "Build policy ingestion, AI Search retrieval, and citation sources",
+          "outcome": "As the investigation system, I need policy-backed retrieval with source metadata so that every policy claim can be verified.",
+          "estimateHours": 2,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "B",
+          "area": "rag",
+          "dependencies": [
+            "US-4.1"
+          ],
+          "parentEpicKey": "E4",
+          "suggestedBranch": "feat/dl-<issue>-implement-policy-rag",
+          "prdReferences": [
+            "PRD Section 12",
+            "PRD Section 17.2",
+            "PRD Section 18"
+          ],
+          "architectureReferences": [
+            "Architecture Section 16",
+            "Architecture Section 17",
+            "Architecture Section 18",
+            "Architecture Section 19",
+            "ADR-005",
+            "ADR-009"
+          ],
+          "acceptanceCriteria": [
+            "Policy retrieval uses Databricks AI Search.",
+            "Results contain chunk, document, section, policy version, date, and source metadata.",
+            "Unrelated jurisdiction and superseded policy are excluded where metadata permits.",
+            "Retrieved content is marked and handled as untrusted reference material.",
+            "Historical cases, when enabled, are supporting context and never policy authority."
+          ],
+          "tasks": [
+            {
+              "key": "T-4.2.1",
+              "title": "Author or import eight or more synthetic/public policy documents with version, jurisdiction, payment method, dispute reason, effective date, and source type",
+              "outcome": "Author or import eight or more synthetic/public policy documents with version, jurisdiction, payment method, dispute reason, effective date, and source type",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "rag",
+              "dependencies": [],
+              "parentStoryKey": "US-4.2",
+              "prdReferences": [
+                "PRD Section 12",
+                "PRD Section 17.2",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 16",
+                "Architecture Section 17",
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "ADR-005",
+                "ADR-009"
+              ]
+            },
+            {
+              "key": "T-4.2.2",
+              "title": "Implement semantic-section chunking, deterministic chunk IDs, 400 to 800 token target, bounded overlap, deduplication, and injection labelling",
+              "outcome": "Implement semantic-section chunking, deterministic chunk IDs, 400 to 800 token target, bounded overlap, deduplication, and injection labelling",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "rag",
+              "dependencies": [],
+              "parentStoryKey": "US-4.2",
+              "prdReferences": [
+                "PRD Section 12",
+                "PRD Section 17.2",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 16",
+                "Architecture Section 17",
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "ADR-005",
+                "ADR-009"
+              ]
+            },
+            {
+              "key": "T-4.2.3",
+              "title": "Create and synchronize Databricks AI Search Delta Sync policy index with Databricks-managed embeddings",
+              "outcome": "Create and synchronize Databricks AI Search Delta Sync policy index with Databricks-managed embeddings",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "rag",
+              "dependencies": [],
+              "parentStoryKey": "US-4.2",
+              "prdReferences": [
+                "PRD Section 12",
+                "PRD Section 17.2",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 16",
+                "Architecture Section 17",
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "ADR-005",
+                "ADR-009"
+              ]
+            },
+            {
+              "key": "T-4.2.4",
+              "title": "Implement metadata-filtered hybrid retrieval with topK <= 5, source validation, effective-policy filtering, and citation contract",
+              "outcome": "Implement metadata-filtered hybrid retrieval with topK <= 5, source validation, effective-policy filtering, and citation contract",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "rag",
+              "dependencies": [],
+              "parentStoryKey": "US-4.2",
+              "prdReferences": [
+                "PRD Section 12",
+                "PRD Section 17.2",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 16",
+                "Architecture Section 17",
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "ADR-005",
+                "ADR-009"
+              ]
+            },
+            {
+              "key": "T-4.2.5",
+              "title": "Add relevant, irrelevant, cross-jurisdiction, superseded-policy, missing-policy, and prompt-injection retrieval tests",
+              "outcome": "Add relevant, irrelevant, cross-jurisdiction, superseded-policy, missing-policy, and prompt-injection retrieval tests",
+              "estimateHours": 0.2,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "rag",
+              "dependencies": [],
+              "parentStoryKey": "US-4.2",
+              "prdReferences": [
+                "PRD Section 12",
+                "PRD Section 17.2",
+                "PRD Section 18"
+              ],
+              "architectureReferences": [
+                "Architecture Section 16",
+                "Architecture Section 17",
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "ADR-005",
+                "ADR-009"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E5",
+      "title": "Bounded AI Investigation and Validated Recommendation",
+      "outcome": "A controlled function-calling investigation collects evidence, streams progress, validates model output, and persists only a safe draft.",
+      "estimateHours": 6,
+      "priority": "P0",
+      "scope": "mandatory",
+      "increment": "B",
+      "area": "ai",
+      "dependencies": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "prdReferences": [
+        "FR-AI-01 to FR-AI-12",
+        "PRD Section 13",
+        "PRD Section 14",
+        "PRD Section 15",
+        "PRD Section 16"
+      ],
+      "architectureReferences": [
+        "Architecture Section 13",
+        "Architecture Section 14",
+        "Architecture Section 15",
+        "Architecture Section 16",
+        "Architecture Section 17",
+        "Architecture Section 18",
+        "Architecture Section 19",
+        "Architecture Section 23",
+        "Architecture Section 24",
+        "ADR-003",
+        "ADR-004",
+        "ADR-007",
+        "ADR-008",
+        "ADR-009"
+      ],
+      "stories": [
+        {
+          "key": "US-5.1",
+          "title": "Implement typed tools, authorization, and bounded orchestration",
+          "outcome": "As the application, I need a bounded orchestrator that permits genuine model-selected tools without granting arbitrary authority.",
+          "estimateHours": 3,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "B",
+          "area": "ai",
+          "dependencies": [
+            "US-3.1",
+            "US-4.1",
+            "US-4.2"
+          ],
+          "parentEpicKey": "E5",
+          "suggestedBranch": "feat/dl-<issue>-implement-bounded-investigation-orchestrator",
+          "prdReferences": [
+            "FR-AI-01 to FR-AI-12",
+            "PRD Section 13",
+            "PRD Section 14"
+          ],
+          "architectureReferences": [
+            "Architecture Section 13",
+            "Architecture Section 14",
+            "Architecture Section 15",
+            "ADR-003",
+            "ADR-004",
+            "ADR-008"
+          ],
+          "acceptanceCriteria": [
+            "Primary duplicate-debit journey executes at least four genuine tools.",
+            "The model cannot execute arbitrary SQL, URLs, shell commands, or unapproved functions.",
+            "Critical tool failure prevents recommendation generation.",
+            "Enrichment failure is disclosed and may continue only according to policy.",
+            "Identical tool and argument combinations cannot loop.",
+            "Tool-call evidence records provenance, duration, status, and sanitized error code."
+          ],
+          "tasks": [
+            {
+              "key": "T-5.1.1",
+              "title": "Define typed tool interface, execution context, registry, input/output schemas, provenance envelope, criticality, and access classification",
+              "outcome": "Define typed tool interface, execution context, registry, input/output schemas, provenance envelope, criticality, and access classification",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.1",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 13",
+                "PRD Section 14"
+              ],
+              "architectureReferences": [
+                "Architecture Section 13",
+                "Architecture Section 14",
+                "Architecture Section 15",
+                "ADR-003",
+                "ADR-004",
+                "ADR-008"
+              ]
+            },
+            {
+              "key": "T-5.1.2",
+              "title": "Implement get_transaction, get_transaction_timeline, get_customer_dispute_history, retrieve_dispute_policy, and deterministic calculate_resolution_deadline",
+              "outcome": "Implement get_transaction, get_transaction_timeline, get_customer_dispute_history, retrieve_dispute_policy, and deterministic calculate_resolution_deadline",
+              "estimateHours": 0.8,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.1",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 13",
+                "PRD Section 14"
+              ],
+              "architectureReferences": [
+                "Architecture Section 13",
+                "Architecture Section 14",
+                "Architecture Section 15",
+                "ADR-003",
+                "ADR-004",
+                "ADR-008"
+              ]
+            },
+            {
+              "key": "T-5.1.3",
+              "title": "Implement optional find_similar_resolved_cases behind Cut 1 boundary and validated PostgreSQL save_investigation release condition",
+              "outcome": "Implement optional find_similar_resolved_cases behind Cut 1 boundary and validated PostgreSQL save_investigation release condition",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.1",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 13",
+                "PRD Section 14"
+              ],
+              "architectureReferences": [
+                "Architecture Section 13",
+                "Architecture Section 14",
+                "Architecture Section 15",
+                "ADR-003",
+                "ADR-004",
+                "ADR-008"
+              ]
+            },
+            {
+              "key": "T-5.1.4",
+              "title": "Implement bounded planning loop with mandatory evidence policy, allowlist, maximum 10 calls, duplicate-call detection, timeout, one transient retry, and termination rules",
+              "outcome": "Implement bounded planning loop with mandatory evidence policy, allowlist, maximum 10 calls, duplicate-call detection, timeout, one transient retry, and termination rules",
+              "estimateHours": 0.9,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.1",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 13",
+                "PRD Section 14"
+              ],
+              "architectureReferences": [
+                "Architecture Section 13",
+                "Architecture Section 14",
+                "Architecture Section 15",
+                "ADR-003",
+                "ADR-004",
+                "ADR-008"
+              ]
+            },
+            {
+              "key": "T-5.1.5",
+              "title": "Authorize every tool using server-derived tenant, user, role, case, run, and deadline context; record sanitized execution traces",
+              "outcome": "Authorize every tool using server-derived tenant, user, role, case, run, and deadline context; record sanitized execution traces",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.1",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 13",
+                "PRD Section 14"
+              ],
+              "architectureReferences": [
+                "Architecture Section 13",
+                "Architecture Section 14",
+                "Architecture Section 15",
+                "ADR-003",
+                "ADR-004",
+                "ADR-008"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "US-5.2",
+          "title": "Stream progress and persist only validated recommendations",
+          "outcome": "As an analyst, I need visible investigation progress and a trustworthy draft recommendation so that I can understand what the AI used and safely decide.",
+          "estimateHours": 3,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "B",
+          "area": "ai",
+          "dependencies": [
+            "US-5.1"
+          ],
+          "parentEpicKey": "E5",
+          "suggestedBranch": "feat/dl-<issue>-deliver-validated-investigation-result",
+          "prdReferences": [
+            "FR-AI-01 to FR-AI-12",
+            "PRD Section 15",
+            "PRD Section 16"
+          ],
+          "architectureReferences": [
+            "Architecture Section 18",
+            "Architecture Section 19",
+            "Architecture Section 23",
+            "Architecture Section 24",
+            "ADR-007",
+            "ADR-009"
+          ],
+          "acceptanceCriteria": [
+            "Progress events begin immediately after run creation and do not expose prompts, credentials, hidden reasoning, raw SQL, or unrestricted records.",
+            "Only one active run can exist per case.",
+            "Recommendation includes summary, evidence, policy, missing information, action, confidence, citations, tools, token usage, latency, deadline, DRAFT, and humanApprovalRequired: true.",
+            "Every policy claim maps to retrieved citation IDs.",
+            "Every amount, status, and deadline maps to deterministic evidence.",
+            "One failed repair marks the run Failed and does not create a valid recommendation.",
+            "G3 passes."
+          ],
+          "tasks": [
+            {
+              "key": "T-5.2.1",
+              "title": "Implement investigation creation, idempotency, persisted state transitions, and typed SSE events for run and tool progress",
+              "outcome": "Implement investigation creation, idempotency, persisted state transitions, and typed SSE events for run and tool progress",
+              "estimateHours": 0.6,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.2",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 15",
+                "PRD Section 16"
+              ],
+              "architectureReferences": [
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "Architecture Section 23",
+                "Architecture Section 24",
+                "ADR-007",
+                "ADR-009"
+              ]
+            },
+            {
+              "key": "T-5.2.2",
+              "title": "Implement versioned system, planning, synthesis, and repair prompts with evidence hierarchy, untrusted-content policy, human authority, and context limits",
+              "outcome": "Implement versioned system, planning, synthesis, and repair prompts with evidence hierarchy, untrusted-content policy, human authority, and context limits",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.2",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 15",
+                "PRD Section 16"
+              ],
+              "architectureReferences": [
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "Architecture Section 23",
+                "Architecture Section 24",
+                "ADR-007",
+                "ADR-009"
+              ]
+            },
+            {
+              "key": "T-5.2.3",
+              "title": "Implement OpenAI Responses adapter for tool planning and structured recommendation synthesis through LlmPort",
+              "outcome": "Implement OpenAI Responses adapter for tool planning and structured recommendation synthesis through LlmPort",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.2",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 15",
+                "PRD Section 16"
+              ],
+              "architectureReferences": [
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "Architecture Section 23",
+                "Architecture Section 24",
+                "ADR-007",
+                "ADR-009"
+              ]
+            },
+            {
+              "key": "T-5.2.4",
+              "title": "Implement recommendation schema, one repair attempt, citation resolution, fact grounding, amount/date checks, confidence policy, prohibited-claim checks, draft enforcement, and token/cost accounting",
+              "outcome": "Implement recommendation schema, one repair attempt, citation resolution, fact grounding, amount/date checks, confidence policy, prohibited-claim checks, draft enforcement, and token/cost accounting",
+              "estimateHours": 0.9,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.2",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 15",
+                "PRD Section 16"
+              ],
+              "architectureReferences": [
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "Architecture Section 23",
+                "Architecture Section 24",
+                "ADR-007",
+                "ADR-009"
+              ]
+            },
+            {
+              "key": "T-5.2.5",
+              "title": "Persist recommendation and citations transactionally only after validation; expose success, partial enrichment, timeout, missing transaction, missing policy, LLM failure, and invalid-output UI states",
+              "outcome": "Persist recommendation and citations transactionally only after validation; expose success, partial enrichment, timeout, missing transaction, missing policy, LLM failure, and invalid-output UI states",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "B",
+              "area": "ai",
+              "dependencies": [],
+              "parentStoryKey": "US-5.2",
+              "prdReferences": [
+                "FR-AI-01 to FR-AI-12",
+                "PRD Section 15",
+                "PRD Section 16"
+              ],
+              "architectureReferences": [
+                "Architecture Section 18",
+                "Architecture Section 19",
+                "Architecture Section 23",
+                "Architecture Section 24",
+                "ADR-007",
+                "ADR-009"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E6",
+      "title": "Human Decision Workflow and Auditability",
+      "outcome": "Consequential case actions require authenticated human intent, preserve the AI draft, and create an auditable history.",
+      "estimateHours": 2.5,
+      "priority": "P0",
+      "scope": "mandatory",
+      "increment": "C",
+      "area": "ui",
+      "dependencies": [
+        "E5"
+      ],
+      "prdReferences": [
+        "FR-REC-01 to FR-REC-08",
+        "FR-AUDIT-01 to FR-AUDIT-05"
+      ],
+      "architectureReferences": [
+        "Architecture Section 20",
+        "Architecture Section 22",
+        "Architecture Section 23"
+      ],
+      "stories": [
+        {
+          "key": "US-6.1",
+          "title": "Deliver analyst decisions and immutable audit history",
+          "outcome": "As an analyst, I need explicit accept, override, request-evidence, and escalate actions so that the AI remains advisory and every decision is accountable.",
+          "estimateHours": 2,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "C",
+          "area": "ui",
+          "dependencies": [
+            "US-5.2"
+          ],
+          "parentEpicKey": "E6",
+          "suggestedBranch": "feat/dl-<issue>-implement-human-decision-workflow",
+          "prdReferences": [
+            "FR-REC-01 to FR-REC-08",
+            "FR-AUDIT-01 to FR-AUDIT-05"
+          ],
+          "architectureReferences": [
+            "Architecture Section 20",
+            "Architecture Section 22",
+            "Architecture Section 23"
+          ],
+          "acceptanceCriteria": [
+            "No decision occurs without explicit authenticated human action.",
+            "Override requires a non-empty reason and preserves the original AI recommendation.",
+            "Stale case version returns 409 CASE_STATE_CONFLICT without partial state.",
+            "Audit events are appended for investigation, tools, recommendation, and human actions.",
+            "No UI or API action can issue money, refunds, account blocks, fraud labels, merchant contact, or regulatory submissions."
+          ],
+          "tasks": [
+            {
+              "key": "T-6.1.1",
+              "title": "Implement decision command schemas, capability checks, allowed state transitions, expected case version, and action-specific validation",
+              "outcome": "Implement decision command schemas, capability checks, allowed state transitions, expected case version, and action-specific validation",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "C",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-6.1",
+              "prdReferences": [
+                "FR-REC-01 to FR-REC-08",
+                "FR-AUDIT-01 to FR-AUDIT-05"
+              ],
+              "architectureReferences": [
+                "Architecture Section 20",
+                "Architecture Section 22",
+                "Architecture Section 23"
+              ]
+            },
+            {
+              "key": "T-6.1.2",
+              "title": "Persist human decision, case transition, recommendation status, and audit event in one transaction",
+              "outcome": "Persist human decision, case transition, recommendation status, and audit event in one transaction",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "C",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-6.1",
+              "prdReferences": [
+                "FR-REC-01 to FR-REC-08",
+                "FR-AUDIT-01 to FR-AUDIT-05"
+              ],
+              "architectureReferences": [
+                "Architecture Section 20",
+                "Architecture Section 22",
+                "Architecture Section 23"
+              ]
+            },
+            {
+              "key": "T-6.1.3",
+              "title": "Build accessible accept, override, evidence request, and escalation controls; require reason for override and escalation",
+              "outcome": "Build accessible accept, override, evidence request, and escalation controls; require reason for override and escalation",
+              "estimateHours": 0.6,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "C",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-6.1",
+              "prdReferences": [
+                "FR-REC-01 to FR-REC-08",
+                "FR-AUDIT-01 to FR-AUDIT-05"
+              ],
+              "architectureReferences": [
+                "Architecture Section 20",
+                "Architecture Section 22",
+                "Architecture Section 23"
+              ]
+            },
+            {
+              "key": "T-6.1.4",
+              "title": "Display preserved AI draft, human decision, actor, role, reason, state transition, timestamp, and audit history",
+              "outcome": "Display preserved AI draft, human decision, actor, role, reason, state transition, timestamp, and audit history",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "C",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-6.1",
+              "prdReferences": [
+                "FR-REC-01 to FR-REC-08",
+                "FR-AUDIT-01 to FR-AUDIT-05"
+              ],
+              "architectureReferences": [
+                "Architecture Section 20",
+                "Architecture Section 22",
+                "Architecture Section 23"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "US-6.2",
+          "title": "Deliver reviewer visibility and basic review action",
+          "outcome": "As a Reviewer, I need to inspect escalated cases, citations, traces, and analyst reasoning so that difficult cases receive accountable review.",
+          "estimateHours": 0.5,
+          "priority": "P1",
+          "scope": "cut1",
+          "increment": "C",
+          "area": "ui",
+          "dependencies": [
+            "US-6.1"
+          ],
+          "parentEpicKey": "E6",
+          "suggestedBranch": "feat/dl-<issue>-add-reviewer-workflow",
+          "prdReferences": [
+            "FR-REC-01 to FR-REC-08"
+          ],
+          "architectureReferences": [
+            "Architecture Section 20",
+            "Architecture Section 22"
+          ],
+          "acceptanceCriteria": [
+            "Analyst cannot access reviewer-only evaluation run and detailed trace actions.",
+            "Reviewer sees original claim, tools, citations, AI draft, analyst action, and reason.",
+            "Basic approve or return action is audited.",
+            "Cut 1 removal does not affect analyst decisions, escalation, audit, or Reviewer role resolution."
+          ],
+          "tasks": [
+            {
+              "key": "T-6.2.1",
+              "title": "Add reviewer-only escalated queue, trace visibility, evaluation visibility, and review details",
+              "outcome": "Add reviewer-only escalated queue, trace visibility, evaluation visibility, and review details",
+              "estimateHours": 0.3,
+              "priority": "P1",
+              "scope": "cut1",
+              "increment": "C",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-6.2",
+              "prdReferences": [
+                "FR-REC-01 to FR-REC-08"
+              ],
+              "architectureReferences": [
+                "Architecture Section 20",
+                "Architecture Section 22"
+              ]
+            },
+            {
+              "key": "T-6.2.2",
+              "title": "Add approve and basic return action, with detailed return workflow isolated for Cut 1",
+              "outcome": "Add approve and basic return action, with detailed return workflow isolated for Cut 1",
+              "estimateHours": 0.2,
+              "priority": "P1",
+              "scope": "cut1",
+              "increment": "C",
+              "area": "ui",
+              "dependencies": [],
+              "parentStoryKey": "US-6.2",
+              "prdReferences": [
+                "FR-REC-01 to FR-REC-08"
+              ],
+              "architectureReferences": [
+                "Architecture Section 20",
+                "Architecture Section 22"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E7",
+      "title": "Evaluations, Testing, Accessibility, and Hardening",
+      "outcome": "The product demonstrates measured AI quality, tested guardrails, release-critical browser behaviour, accessibility, and performance awareness.",
+      "estimateHours": 3.5,
+      "priority": "P0",
+      "scope": "mandatory",
+      "increment": "D",
+      "area": "quality",
+      "dependencies": [
+        "E5",
+        "E6"
+      ],
+      "prdReferences": [
+        "FR-EVAL-01 to FR-EVAL-07",
+        "PRD Section 15",
+        "PRD Section 21",
+        "PRD Section 24",
+        "PRD Section 29"
+      ],
+      "architectureReferences": [
+        "Architecture Section 21",
+        "Architecture Section 24",
+        "Architecture Section 25",
+        "Architecture Section 26",
+        "Architecture Section 27",
+        "Architecture Section 28"
+      ],
+      "stories": [
+        {
+          "key": "US-7.1",
+          "title": "Build golden evaluation dataset, runner, and dashboard",
+          "outcome": "As a Reviewer or evaluator, I need reproducible quality metrics so that the AI is assessed as a system rather than trusted as a chatbot.",
+          "estimateHours": 2,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "C",
+          "area": "quality",
+          "dependencies": [
+            "US-5.2"
+          ],
+          "parentEpicKey": "E7",
+          "suggestedBranch": "feat/dl-<issue>-implement-ai-evaluations",
+          "prdReferences": [
+            "FR-EVAL-01 to FR-EVAL-07",
+            "PRD Section 15",
+            "PRD Section 21",
+            "PRD Section 24",
+            "PRD Section 29"
+          ],
+          "architectureReferences": [
+            "Architecture Section 21",
+            "Architecture Section 24",
+            "Architecture Section 25",
+            "Architecture Section 26"
+          ],
+          "acceptanceCriteria": [
+            "At least 15 evaluation cases execute reproducibly.",
+            "Critical guardrails use deterministic assertions rather than only LLM-as-judge.",
+            "Dashboard shows overall pass rate, tool accuracy, retrieval/citation quality, groundedness, escalation, structured output, token usage, latency, and cost.",
+            "MLflow failure does not block product evaluation when PostgreSQL fallback is available.",
+            "Prompt or model change requires a new evaluation result before release."
+          ],
+          "tasks": [
+            {
+              "key": "T-7.1.1",
+              "title": "Define versioned golden evaluation schema and create at least 15 cases covering required tools, policy metadata, recommendation category, escalation, citations, prohibited claims, deadlines, failures, and prompt injection",
+              "outcome": "Define versioned golden evaluation schema and create at least 15 cases covering required tools, policy metadata, recommendation category, escalation, citations, prohibited claims, deadlines, failures, and prompt injection",
+              "estimateHours": 0.7,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "C",
+              "area": "quality",
+              "dependencies": [],
+              "parentStoryKey": "US-7.1",
+              "prdReferences": [
+                "FR-EVAL-01 to FR-EVAL-07",
+                "PRD Section 15",
+                "PRD Section 21",
+                "PRD Section 24",
+                "PRD Section 29"
+              ],
+              "architectureReferences": [
+                "Architecture Section 21",
+                "Architecture Section 24",
+                "Architecture Section 25",
+                "Architecture Section 26"
+              ]
+            },
+            {
+              "key": "T-7.1.2",
+              "title": "Implement deterministic scorers for tool selection, arguments, deadline, citations, schema validity, escalation, unsupported claims, latency, tokens, cost, and call efficiency",
+              "outcome": "Implement deterministic scorers for tool selection, arguments, deadline, citations, schema validity, escalation, unsupported claims, latency, tokens, cost, and call efficiency",
+              "estimateHours": 0.5,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "C",
+              "area": "quality",
+              "dependencies": [],
+              "parentStoryKey": "US-7.1",
+              "prdReferences": [
+                "FR-EVAL-01 to FR-EVAL-07",
+                "PRD Section 15",
+                "PRD Section 21",
+                "PRD Section 24",
+                "PRD Section 29"
+              ],
+              "architectureReferences": [
+                "Architecture Section 21",
+                "Architecture Section 24",
+                "Architecture Section 25",
+                "Architecture Section 26"
+              ]
+            },
+            {
+              "key": "T-7.1.3",
+              "title": "Implement evaluation runner with deterministic adapters, optional live mode, dataset version, prompt version, model ID, per-case results, and failure categories",
+              "outcome": "Implement evaluation runner with deterministic adapters, optional live mode, dataset version, prompt version, model ID, per-case results, and failure categories",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "C",
+              "area": "quality",
+              "dependencies": [],
+              "parentStoryKey": "US-7.1",
+              "prdReferences": [
+                "FR-EVAL-01 to FR-EVAL-07",
+                "PRD Section 15",
+                "PRD Section 21",
+                "PRD Section 24",
+                "PRD Section 29"
+              ],
+              "architectureReferences": [
+                "Architecture Section 21",
+                "Architecture Section 24",
+                "Architecture Section 25",
+                "Architecture Section 26"
+              ]
+            },
+            {
+              "key": "T-7.1.4",
+              "title": "Build Reviewer evaluation dashboard with overall pass rate, key metrics, failed categories, per-case inspection, tokens, latency, and cost; log to MLflow when available with PostgreSQL fallback",
+              "outcome": "Build Reviewer evaluation dashboard with overall pass rate, key metrics, failed categories, per-case inspection, tokens, latency, and cost; log to MLflow when available with PostgreSQL fallback",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "C",
+              "area": "quality",
+              "dependencies": [],
+              "parentStoryKey": "US-7.1",
+              "prdReferences": [
+                "FR-EVAL-01 to FR-EVAL-07",
+                "PRD Section 15",
+                "PRD Section 21",
+                "PRD Section 24",
+                "PRD Section 29"
+              ],
+              "architectureReferences": [
+                "Architecture Section 21",
+                "Architecture Section 24",
+                "Architecture Section 25",
+                "Architecture Section 26"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "US-7.2",
+          "title": "Complete quality, security, accessibility, and performance hardening",
+          "outcome": "As the engineering owner, I need release-critical evidence so that the deployed demo fails closed and remains explainable.",
+          "estimateHours": 1.5,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "D",
+          "area": "quality",
+          "dependencies": [
+            "US-7.1",
+            "US-6.1"
+          ],
+          "parentEpicKey": "E7",
+          "suggestedBranch": "test/dl-<issue>-harden-release-critical-flows",
+          "prdReferences": [
+            "PRD Section 21",
+            "PRD Section 24"
+          ],
+          "architectureReferences": [
+            "Architecture Section 26",
+            "Architecture Section 27",
+            "Architecture Section 28"
+          ],
+          "acceptanceCriteria": [
+            "Required checks are classified as PASS, FAIL, NOT AVAILABLE, or NOT APPLICABLE.",
+            "No skipped or neutral required check is represented as PASS.",
+            "Playwright evidence is uploaded even on failure.",
+            "Unexpected console.error, unhandled page error, or failed application resource fails E2E.",
+            "Cross-tenant, prompt injection, arbitrary SQL, unapproved tool, missing evidence, timeout, malformed output, and human-bypass cases are covered.",
+            "G4 passes."
+          ],
+          "tasks": [
+            {
+              "key": "T-7.2.1",
+              "title": "Complete unit coverage for deadline, schemas, citation/grounding, confidence, capabilities, tenant policy, state transitions, idempotency, cost, injection handling, and context budget",
+              "outcome": "Complete unit coverage for deadline, schemas, citation/grounding, confidence, capabilities, tenant policy, state transitions, idempotency, cost, injection handling, and context budget",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "quality",
+              "dependencies": [],
+              "parentStoryKey": "US-7.2",
+              "prdReferences": [
+                "PRD Section 21",
+                "PRD Section 24"
+              ],
+              "architectureReferences": [
+                "Architecture Section 26",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            },
+            {
+              "key": "T-7.2.2",
+              "title": "Complete integration coverage for Prisma queries, active-run uniqueness, recommendation persistence, decisions, audit, and controlled vendor adapter responses",
+              "outcome": "Complete integration coverage for Prisma queries, active-run uniqueness, recommendation persistence, decisions, audit, and controlled vendor adapter responses",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "quality",
+              "dependencies": [],
+              "parentStoryKey": "US-7.2",
+              "prdReferences": [
+                "PRD Section 21",
+                "PRD Section 24"
+              ],
+              "architectureReferences": [
+                "Architecture Section 26",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            },
+            {
+              "key": "T-7.2.3",
+              "title": "Add Playwright critical flow for test sign-in, queue, case, investigation, citations, accept/override/escalate, audit, evaluation dashboard, unauthorized route, and cross-tenant denial",
+              "outcome": "Add Playwright critical flow for test sign-in, queue, case, investigation, citations, accept/override/escalate, audit, evaluation dashboard, unauthorized route, and cross-tenant denial",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "quality",
+              "dependencies": [],
+              "parentStoryKey": "US-7.2",
+              "prdReferences": [
+                "PRD Section 21",
+                "PRD Section 24"
+              ],
+              "architectureReferences": [
+                "Architecture Section 26",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            },
+            {
+              "key": "T-7.2.4",
+              "title": "Add console/page-error guard, trace/video/screenshots, accessibility scanner, keyboard walkthrough, focus review, responsive review, and reduced-motion check",
+              "outcome": "Add console/page-error guard, trace/video/screenshots, accessibility scanner, keyboard walkthrough, focus review, responsive review, and reduced-motion check",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "quality",
+              "dependencies": [],
+              "parentStoryKey": "US-7.2",
+              "prdReferences": [
+                "PRD Section 21",
+                "PRD Section 24"
+              ],
+              "architectureReferences": [
+                "Architecture Section 26",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            },
+            {
+              "key": "T-7.2.5",
+              "title": "Add bounded query-performance evidence, EXPLAIN ANALYZE note, secrets/dependency review, timeout/retry checks, and failure-state verification",
+              "outcome": "Add bounded query-performance evidence, EXPLAIN ANALYZE note, secrets/dependency review, timeout/retry checks, and failure-state verification",
+              "estimateHours": 0.2,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "quality",
+              "dependencies": [],
+              "parentStoryKey": "US-7.2",
+              "prdReferences": [
+                "PRD Section 21",
+                "PRD Section 24"
+              ],
+              "architectureReferences": [
+                "Architecture Section 26",
+                "Architecture Section 27",
+                "Architecture Section 28"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E8",
+      "title": "CI, Deployment, Documentation, and Release",
+      "outcome": "A signed, protected, reproducible release is deployed, verified, documented, and ready for interview demonstration and rollback.",
+      "estimateHours": 1.5,
+      "priority": "P0",
+      "scope": "mandatory",
+      "increment": "D",
+      "area": "deployment",
+      "dependencies": [
+        "E7"
+      ],
+      "prdReferences": [
+        "PRD Section 25",
+        "PRD Section 26",
+        "PRD Section 34",
+        "PRD Section 35"
+      ],
+      "architectureReferences": [
+        "Architecture Section 29",
+        "Architecture Section 30",
+        "Architecture Section 31",
+        "Architecture Section 32"
+      ],
+      "stories": [
+        {
+          "key": "US-8.1",
+          "title": "Release DisputeLens AI v0.1.0",
+          "outcome": "As an evaluator, I need a working deployed application and transparent repository so that I can verify the complete engineering result.",
+          "estimateHours": 1.5,
+          "priority": "P0",
+          "scope": "mandatory",
+          "increment": "D",
+          "area": "deployment",
+          "dependencies": [
+            "US-7.2"
+          ],
+          "parentEpicKey": "E8",
+          "suggestedBranch": "chore/dl-<issue>-prepare-v0-1-0-release",
+          "prdReferences": [
+            "PRD Section 25",
+            "PRD Section 26",
+            "PRD Section 34",
+            "PRD Section 35"
+          ],
+          "architectureReferences": [
+            "Architecture Section 29",
+            "Architecture Section 30",
+            "Architecture Section 31",
+            "Architecture Section 32"
+          ],
+          "acceptanceCriteria": [
+            "G5 passes.",
+            "Public deployment completes the primary journey.",
+            "Repository contains all required deliverables and no secrets or real data.",
+            "Release PR accounts for scope, cut-line, effort, gates, quality, deployment, limitations, risks, and rollback.",
+            "Signed release tag and GitHub Release exist.",
+            "staging contains release ancestry after synchronization."
+          ],
+          "tasks": [
+            {
+              "key": "T-8.1.1",
+              "title": "Finalize GitHub Actions for quality, E2E, plan/agent validation, and commit signatures with stable required job names and least privilege",
+              "outcome": "Finalize GitHub Actions for quality, E2E, plan/agent validation, and commit signatures with stable required job names and least privilege",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "deployment",
+              "dependencies": [],
+              "parentStoryKey": "US-8.1",
+              "prdReferences": [
+                "PRD Section 25",
+                "PRD Section 26",
+                "PRD Section 34",
+                "PRD Section 35"
+              ],
+              "architectureReferences": [
+                "Architecture Section 29",
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 32"
+              ]
+            },
+            {
+              "key": "T-8.1.2",
+              "title": "Apply production migration and environment configuration, deploy Vercel production, and verify Databricks/OpenAI/PostgreSQL reachability",
+              "outcome": "Apply production migration and environment configuration, deploy Vercel production, and verify Databricks/OpenAI/PostgreSQL reachability",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "deployment",
+              "dependencies": [],
+              "parentStoryKey": "US-8.1",
+              "prdReferences": [
+                "PRD Section 25",
+                "PRD Section 26",
+                "PRD Section 34",
+                "PRD Section 35"
+              ],
+              "architectureReferences": [
+                "Architecture Section 29",
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 32"
+              ]
+            },
+            {
+              "key": "T-8.1.3",
+              "title": "Complete README, setup, environment, Databricks, data generation, migration, evaluation, test, deployment, security, known limitations, architecture, and demo instructions",
+              "outcome": "Complete README, setup, environment, Databricks, data generation, migration, evaluation, test, deployment, security, known limitations, architecture, and demo instructions",
+              "estimateHours": 0.4,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "deployment",
+              "dependencies": [],
+              "parentStoryKey": "US-8.1",
+              "prdReferences": [
+                "PRD Section 25",
+                "PRD Section 26",
+                "PRD Section 34",
+                "PRD Section 35"
+              ],
+              "architectureReferences": [
+                "Architecture Section 29",
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 32"
+              ]
+            },
+            {
+              "key": "T-8.1.4",
+              "title": "Complete traceability, release acceptance, runbook, release notes, screenshots, demo seed reset, and rollback procedure",
+              "outcome": "Complete traceability, release acceptance, runbook, release notes, screenshots, demo seed reset, and rollback procedure",
+              "estimateHours": 0.3,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "deployment",
+              "dependencies": [],
+              "parentStoryKey": "US-8.1",
+              "prdReferences": [
+                "PRD Section 25",
+                "PRD Section 26",
+                "PRD Section 34",
+                "PRD Section 35"
+              ],
+              "architectureReferences": [
+                "Architecture Section 29",
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 32"
+              ]
+            },
+            {
+              "key": "T-8.1.5",
+              "title": "Run production critical E2E, open staging to main release PR, verify signatures and evidence, merge, tag signed v0.1.0, create GitHub Release, and synchronize main back to staging",
+              "outcome": "Run production critical E2E, open staging to main release PR, verify signatures and evidence, merge, tag signed v0.1.0, create GitHub Release, and synchronize main back to staging",
+              "estimateHours": 0.2,
+              "priority": "P0",
+              "scope": "mandatory",
+              "increment": "D",
+              "area": "deployment",
+              "dependencies": [],
+              "parentStoryKey": "US-8.1",
+              "prdReferences": [
+                "PRD Section 25",
+                "PRD Section 26",
+                "PRD Section 34",
+                "PRD Section 35"
+              ],
+              "architectureReferences": [
+                "Architecture Section 29",
+                "Architecture Section 30",
+                "Architecture Section 31",
+                "Architecture Section 32"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

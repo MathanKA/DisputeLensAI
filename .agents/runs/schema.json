@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/MathanKA/DisputeLensAI/.agents/runs/schema.json",
+  "title": "DisputeLens AI Run Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "runId",
+    "active",
+    "epic",
+    "baseBranch",
+    "releaseTarget",
+    "workspaceMode",
+    "mergeMethod",
+    "featureBranchRetention",
+    "sequentialStories",
+    "automaticStoryMerge",
+    "automaticNextStoryExecution",
+    "releasePrBehavior",
+    "stories",
+    "retryBudgets",
+    "finalization",
+    "authorizationExpiresAt",
+    "stopConditions"
+  ],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0" },
+    "runId": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "active": { "type": "boolean" },
+    "epic": { "type": "string", "pattern": "^E[0-8]$" },
+    "baseBranch": { "type": "string", "const": "staging" },
+    "releaseTarget": { "type": "string", "const": "main" },
+    "workspaceMode": { "type": "string", "enum": ["local", "worktree"] },
+    "mergeMethod": { "type": "string", "const": "merge" },
+    "featureBranchRetention": { "type": "string", "const": "retain" },
+    "sequentialStories": { "type": "boolean", "const": true },
+    "automaticStoryMerge": { "type": "boolean" },
+    "automaticNextStoryExecution": { "type": "boolean" },
+    "releasePrBehavior": {
+      "type": "string",
+      "enum": ["none", "open", "open-and-wait"]
+    },
+    "stories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "storyKey",
+          "issueNumber",
+          "taskIssueNumbers",
+          "branch",
+          "dependencies"
+        ],
+        "properties": {
+          "storyKey": { "type": "string", "pattern": "^US-[0-9]+\\.[0-9]+$" },
+          "issueNumber": { "type": "integer", "minimum": 1 },
+          "taskIssueNumbers": {
+            "type": "array",
+            "items": { "type": "integer", "minimum": 1 }
+          },
+          "branch": {
+            "type": "string",
+            "pattern": "^(feat|fix|chore|test|docs)/dl-[0-9]+-[a-z0-9-]+$"
+          },
+          "dependencies": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "retryBudgets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "implementationRepair",
+        "verifierRerun",
+        "transientCiRerun",
+        "deploymentRepair"
+      ],
+      "properties": {
+        "implementationRepair": { "type": "integer", "minimum": 0, "maximum": 1 },
+        "verifierRerun": { "type": "integer", "minimum": 0, "maximum": 1 },
+        "transientCiRerun": { "type": "integer", "minimum": 0, "maximum": 1 },
+        "deploymentRepair": { "type": "integer", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "finalization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["deactivateOnCompletion", "requireEpicConvergence"],
+      "properties": {
+        "deactivateOnCompletion": { "type": "boolean" },
+        "requireEpicConvergence": { "type": "boolean" }
+      }
+    },
+    "authorizationExpiresAt": { "type": "string", "format": "date-time" },
+    "stopConditions": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}

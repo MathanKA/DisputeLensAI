@@ -1,0 +1,1827 @@
+{
+  "generatedFor": "DisputeLens AI v0.1.0 Delivery",
+  "mode": "apply",
+  "planId": "disputelens-v1",
+  "projectTitle": "DisputeLens AI v0.1.0 Delivery",
+  "milestone": "v0.1.0",
+  "repository": "MathanKA/DisputeLensAI",
+  "counts": {
+    "epics": 9,
+    "stories": 16,
+    "tasks": 71
+  },
+  "labels": [
+    "area:ai",
+    "area:api",
+    "area:auth",
+    "area:data",
+    "area:deployment",
+    "area:foundation",
+    "area:quality",
+    "area:rag",
+    "area:security",
+    "area:ui",
+    "increment:a",
+    "increment:b",
+    "increment:c",
+    "increment:d",
+    "managed:disputelens-v1",
+    "priority:p0",
+    "priority:p1",
+    "priority:p2",
+    "scope:cut1",
+    "scope:cut2",
+    "scope:documentation",
+    "scope:mandatory",
+    "type:epic",
+    "type:story",
+    "type:task"
+  ],
+  "projectFields": [
+    "Status",
+    "Work Type",
+    "Scope",
+    "Increment",
+    "Priority",
+    "Area",
+    "Estimate",
+    "PRD References",
+    "Architecture References",
+    "Plan Key"
+  ],
+  "projectViews": {
+    "requested": [
+      "Delivery Board",
+      "Backlog Table",
+      "Release Scope",
+      "Blocked and Cut",
+      "Day 1",
+      "Day 2",
+      "Day 3"
+    ],
+    "created": [],
+    "manualConfiguration": [
+      {
+        "view": "Delivery Board",
+        "instructions": "Board layout grouped by Status; filter: managed:disputelens-v1."
+      },
+      {
+        "view": "Backlog Table",
+        "instructions": "Table layout sorted by Plan Key; columns: Status, Work Type, Scope, Increment, Priority, Area, Estimate."
+      },
+      {
+        "view": "Release Scope",
+        "instructions": "Table filtered to Scope = mandatory; group by Increment."
+      },
+      {
+        "view": "Blocked and Cut",
+        "instructions": "Table filtered to Status in (Blocked, Cut)."
+      },
+      {
+        "view": "Day 1",
+        "instructions": "Table filtered to E0/E1/E2 stories and their tasks (Increment A/B)."
+      },
+      {
+        "view": "Day 2",
+        "instructions": "Table filtered to E3/E4/E5 stories and their tasks."
+      },
+      {
+        "view": "Day 3",
+        "instructions": "Table filtered to E5(US-5.2)/E6/E7/E8 stories and their tasks (Increment C/D)."
+      }
+    ]
+  },
+  "actions": [
+    {
+      "key": "E0",
+      "type": "Epic",
+      "title": "E0: Authority, Governance, and Agent Control",
+      "desiredStatus": "In Progress",
+      "action": "update",
+      "fields": {
+        "Work Type": "Epic",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "2",
+        "PRD References": "",
+        "Architecture References": "Architecture Section 30, Architecture Section 31, Architecture Section 33, Architecture Section 37",
+        "Plan Key": "E0"
+      }
+    },
+    {
+      "key": "E1",
+      "type": "Epic",
+      "title": "E1: External Capability Validation and Walking Skeleton",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Epic",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "4",
+        "PRD References": "PRD Section 18, PRD Section 19, PRD Section 21, PRD Section 27, PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 4, Architecture Section 12, Architecture Section 13, Architecture Section 31, Architecture Section 32, ADR-002, ADR-003, ADR-005, ADR-006",
+        "Plan Key": "E1"
+      }
+    },
+    {
+      "key": "E2",
+      "type": "Epic",
+      "title": "E2: Application Foundation and PostgreSQL Operational Model",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Epic",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "4",
+        "PRD References": "PRD Section 9, PRD Section 11.2, PRD Section 11.3, PRD Section 11.4, PRD Section 11.9, PRD Section 17.4, PRD Section 19, PRD Section 22",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11, Architecture Section 22, Architecture Section 23, ADR-001, ADR-002",
+        "Plan Key": "E2"
+      }
+    },
+    {
+      "key": "E3",
+      "type": "Epic",
+      "title": "E3: Authentication, Tenant Isolation, and Core Experience",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Epic",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "auth",
+        "Estimate": "6",
+        "PRD References": "FR-AUTH-01 to FR-AUTH-09, FR-QUEUE-01 to FR-QUEUE-08, FR-DASH-01 to FR-DASH-03, FR-CASE-01 to FR-CASE-10",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 10, Architecture Section 27, ADR-006",
+        "Plan Key": "E3"
+      }
+    },
+    {
+      "key": "E4",
+      "type": "Epic",
+      "title": "E4: Databricks Analytical Data and Policy RAG",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Epic",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "5",
+        "PRD References": "PRD Section 11.6, PRD Section 12, PRD Section 17.1, PRD Section 17.2, PRD Section 17.3, PRD Section 17.4, PRD Section 17.5, PRD Section 18",
+        "Architecture References": "Architecture Section 12, Architecture Section 15, Architecture Section 16, ADR-002, ADR-005",
+        "Plan Key": "E4"
+      }
+    },
+    {
+      "key": "E5",
+      "type": "Epic",
+      "title": "E5: Bounded AI Investigation and Validated Recommendation",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Epic",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "6",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 13, PRD Section 14, PRD Section 15, PRD Section 16",
+        "Architecture References": "Architecture Section 13, Architecture Section 14, Architecture Section 15, Architecture Section 16, Architecture Section 17, Architecture Section 18, Architecture Section 19, Architecture Section 23, Architecture Section 24, ADR-003, ADR-004, ADR-007, ADR-008, ADR-009",
+        "Plan Key": "E5"
+      }
+    },
+    {
+      "key": "E6",
+      "type": "Epic",
+      "title": "E6: Human Decision Workflow and Auditability",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Epic",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "2.5",
+        "PRD References": "FR-REC-01 to FR-REC-08, FR-AUDIT-01 to FR-AUDIT-05",
+        "Architecture References": "Architecture Section 20, Architecture Section 22, Architecture Section 23",
+        "Plan Key": "E6"
+      }
+    },
+    {
+      "key": "E7",
+      "type": "Epic",
+      "title": "E7: Evaluations, Testing, Accessibility, and Hardening",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Epic",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "3.5",
+        "PRD References": "FR-EVAL-01 to FR-EVAL-07, PRD Section 15, PRD Section 21, PRD Section 24, PRD Section 29",
+        "Architecture References": "Architecture Section 21, Architecture Section 24, Architecture Section 25, Architecture Section 26, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "E7"
+      }
+    },
+    {
+      "key": "E8",
+      "type": "Epic",
+      "title": "E8: CI, Deployment, Documentation, and Release",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Epic",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "1.5",
+        "PRD References": "PRD Section 25, PRD Section 26, PRD Section 34, PRD Section 35",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "E8"
+      }
+    },
+    {
+      "key": "T-0.1.1",
+      "type": "Task",
+      "title": "T-0.1.1: Resolve and record architecture exit decisions, repository constants, branch policy, merge method, capacity, model configuration approach, and cut-line",
+      "desiredStatus": "In Progress",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "0.4",
+        "PRD References": "",
+        "Architecture References": "Architecture Section 30, Architecture Section 31, Architecture Section 33, Architecture Section 37",
+        "Plan Key": "T-0.1.1"
+      }
+    },
+    {
+      "key": "T-0.1.2",
+      "type": "Task",
+      "title": "T-0.1.2: Add controlling documents, ADR index, traceability skeleton, release acceptance skeleton, and runbook skeleton under docs/",
+      "desiredStatus": "In Progress",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "0.4",
+        "PRD References": "",
+        "Architecture References": "Architecture Section 30, Architecture Section 31, Architecture Section 33, Architecture Section 37",
+        "Plan Key": "T-0.1.2"
+      }
+    },
+    {
+      "key": "T-0.1.3",
+      "type": "Task",
+      "title": "T-0.1.3: Create plan-as-code schema, managed issue keys, importer dry-run, Project fields, labels, milestone, and views",
+      "desiredStatus": "In Progress",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "0.5",
+        "PRD References": "",
+        "Architecture References": "Architecture Section 30, Architecture Section 31, Architecture Section 33, Architecture Section 37",
+        "Plan Key": "T-0.1.3"
+      }
+    },
+    {
+      "key": "T-0.1.4",
+      "type": "Task",
+      "title": "T-0.1.4: Add AGENTS.md, canonical story-loop skill, read-only verifier, Cursor adapter, Codex adapter, PR template, and validation script skeleton",
+      "desiredStatus": "In Progress",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "0.7",
+        "PRD References": "",
+        "Architecture References": "Architecture Section 30, Architecture Section 31, Architecture Section 33, Architecture Section 37",
+        "Plan Key": "T-0.1.4"
+      }
+    },
+    {
+      "key": "T-1.1.1",
+      "type": "Task",
+      "title": "T-1.1.1: Create typed environment schema and .env.example without secrets",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "0.3",
+        "PRD References": "PRD Section 18, PRD Section 19, PRD Section 21, PRD Section 27, PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 4, Architecture Section 12, Architecture Section 13, Architecture Section 31, Architecture Section 32, ADR-002, ADR-003, ADR-005, ADR-006",
+        "Plan Key": "T-1.1.1"
+      }
+    },
+    {
+      "key": "T-1.1.2",
+      "type": "Task",
+      "title": "T-1.1.2: Validate Neon PostgreSQL connectivity and migration permissions",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "0.3",
+        "PRD References": "PRD Section 18, PRD Section 19, PRD Section 21, PRD Section 27, PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 4, Architecture Section 12, Architecture Section 13, Architecture Section 31, Architecture Section 32, ADR-002, ADR-003, ADR-005, ADR-006",
+        "Plan Key": "T-1.1.2"
+      }
+    },
+    {
+      "key": "T-1.1.3",
+      "type": "Task",
+      "title": "T-1.1.3: Execute one parameterized Databricks SQL statement through a minimal server adapter",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "0.6",
+        "PRD References": "PRD Section 18, PRD Section 19, PRD Section 21, PRD Section 27, PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 4, Architecture Section 12, Architecture Section 13, Architecture Section 31, Architecture Section 32, ADR-002, ADR-003, ADR-005, ADR-006",
+        "Plan Key": "T-1.1.3"
+      }
+    },
+    {
+      "key": "T-1.1.4",
+      "type": "Task",
+      "title": "T-1.1.4: Provision or validate Unity Catalog, embedding endpoint, AI Search endpoint, and one searchable test chunk",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "0.8",
+        "PRD References": "PRD Section 18, PRD Section 19, PRD Section 21, PRD Section 27, PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 4, Architecture Section 12, Architecture Section 13, Architecture Section 31, Architecture Section 32, ADR-002, ADR-003, ADR-005, ADR-006",
+        "Plan Key": "T-1.1.4"
+      }
+    },
+    {
+      "key": "T-1.1.5",
+      "type": "Task",
+      "title": "T-1.1.5: Validate Google, Microsoft, OpenAI, GitHub, and Vercel configuration feasibility, recording limitations and evidence",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "0.5",
+        "PRD References": "PRD Section 18, PRD Section 19, PRD Section 21, PRD Section 27, PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 4, Architecture Section 12, Architecture Section 13, Architecture Section 31, Architecture Section 32, ADR-002, ADR-003, ADR-005, ADR-006",
+        "Plan Key": "T-1.1.5"
+      }
+    },
+    {
+      "key": "T-1.2.1",
+      "type": "Task",
+      "title": "T-1.2.1: Bootstrap Next.js, React, TypeScript, Tailwind, lint, formatting, test, and build scripts with pinned runtime and pnpm version",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "T-1.2.1"
+      }
+    },
+    {
+      "key": "T-1.2.2",
+      "type": "Task",
+      "title": "T-1.2.2: Add modular folders, dependency-boundary rules, typed API envelope, logger, error taxonomy, and request correlation ID",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "T-1.2.2"
+      }
+    },
+    {
+      "key": "T-1.2.3",
+      "type": "Task",
+      "title": "T-1.2.3: Add /api/health with safe Postgres, Databricks, OpenAI configuration status and no secret leakage",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "0.3",
+        "PRD References": "PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "T-1.2.3"
+      }
+    },
+    {
+      "key": "T-1.2.4",
+      "type": "Task",
+      "title": "T-1.2.4: Configure Vercel preview deployment and confirm deployed server reachability to PostgreSQL and Databricks",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "T-1.2.4"
+      }
+    },
+    {
+      "key": "T-2.1.1",
+      "type": "Task",
+      "title": "T-2.1.1: Model Auth.js entities, organizations, memberships, roles, dispute cases, investigation runs, tool executions, recommendations, citations, human decisions, and audit events in Prisma",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "0.8",
+        "PRD References": "PRD Section 9, PRD Section 11.2, PRD Section 11.3, PRD Section 11.4, PRD Section 11.9, PRD Section 22",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11, Architecture Section 22, Architecture Section 23, ADR-001, ADR-002",
+        "Plan Key": "T-2.1.1"
+      }
+    },
+    {
+      "key": "T-2.1.2",
+      "type": "Task",
+      "title": "T-2.1.2: Add enums, foreign keys, uniqueness, case versioning, idempotency key, money-in-minor-units, and one-active-investigation partial constraint",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 9, PRD Section 11.2, PRD Section 11.3, PRD Section 11.4, PRD Section 11.9, PRD Section 22",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11, Architecture Section 22, Architecture Section 23, ADR-001, ADR-002",
+        "Plan Key": "T-2.1.2"
+      }
+    },
+    {
+      "key": "T-2.1.3",
+      "type": "Task",
+      "title": "T-2.1.3: Add tenant-first indexes, cursor ordering indexes, migrations, and rollback notes",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 9, PRD Section 11.2, PRD Section 11.3, PRD Section 11.4, PRD Section 11.9, PRD Section 22",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11, Architecture Section 22, Architecture Section 23, ADR-001, ADR-002",
+        "Plan Key": "T-2.1.3"
+      }
+    },
+    {
+      "key": "T-2.1.4",
+      "type": "Task",
+      "title": "T-2.1.4: Seed NovaPay, Analyst and Reviewer memberships, queue cases, and the deterministic duplicate-debit demo case",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 9, PRD Section 11.2, PRD Section 11.3, PRD Section 11.4, PRD Section 11.9, PRD Section 22",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11, Architecture Section 22, Architecture Section 23, ADR-001, ADR-002",
+        "Plan Key": "T-2.1.4"
+      }
+    },
+    {
+      "key": "T-2.2.1",
+      "type": "Task",
+      "title": "T-2.2.1: Create domain types, Zod request/response schemas, repository ports, clock and ID ports, and typed errors",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "api",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 11.2, PRD Section 17.4, PRD Section 19",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11",
+        "Plan Key": "T-2.2.1"
+      }
+    },
+    {
+      "key": "T-2.2.2",
+      "type": "Task",
+      "title": "T-2.2.2: Implement tenant-scoped queue query with search, filters, stable sorting, cursor pagination, bounded page size, and selected fields",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "api",
+        "Estimate": "0.7",
+        "PRD References": "PRD Section 11.2, PRD Section 17.4, PRD Section 19",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11",
+        "Plan Key": "T-2.2.2"
+      }
+    },
+    {
+      "key": "T-2.2.3",
+      "type": "Task",
+      "title": "T-2.2.3: Implement case workspace query with latest investigation, recommendation, decision, and bounded audit history",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "api",
+        "Estimate": "0.5",
+        "PRD References": "PRD Section 11.2, PRD Section 17.4, PRD Section 19",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11",
+        "Plan Key": "T-2.2.3"
+      }
+    },
+    {
+      "key": "T-2.2.4",
+      "type": "Task",
+      "title": "T-2.2.4: Add unit and integration tests for pagination, tenant filters, not-found semantics, indexes, and N+1 avoidance",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "api",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 11.2, PRD Section 17.4, PRD Section 19",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11",
+        "Plan Key": "T-2.2.4"
+      }
+    },
+    {
+      "key": "T-3.1.1",
+      "type": "Task",
+      "title": "T-3.1.1: Configure Auth.js database sessions and Prisma adapter",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "auth",
+        "Estimate": "0.5",
+        "PRD References": "FR-AUTH-01 to FR-AUTH-09",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 10, Architecture Section 27, ADR-006",
+        "Plan Key": "T-3.1.1"
+      }
+    },
+    {
+      "key": "T-3.1.2",
+      "type": "Task",
+      "title": "T-3.1.2: Configure Google and Microsoft Entra ID providers, callbacks, error routing, sign-out, and secure cookie settings",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "auth",
+        "Estimate": "0.8",
+        "PRD References": "FR-AUTH-01 to FR-AUTH-09",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 10, Architecture Section 27, ADR-006",
+        "Plan Key": "T-3.1.2"
+      }
+    },
+    {
+      "key": "T-3.1.3",
+      "type": "Task",
+      "title": "T-3.1.3: Resolve active organization membership and role server-side into TenantContext",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "auth",
+        "Estimate": "0.6",
+        "PRD References": "FR-AUTH-01 to FR-AUTH-09",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 10, Architecture Section 27, ADR-006",
+        "Plan Key": "T-3.1.3"
+      }
+    },
+    {
+      "key": "T-3.1.4",
+      "type": "Task",
+      "title": "T-3.1.4: Implement capability-based authorization for case, investigation, decision, review, evaluation, and trace actions",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "auth",
+        "Estimate": "0.6",
+        "PRD References": "FR-AUTH-01 to FR-AUTH-09",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 10, Architecture Section 27, ADR-006",
+        "Plan Key": "T-3.1.4"
+      }
+    },
+    {
+      "key": "T-3.1.5",
+      "type": "Task",
+      "title": "T-3.1.5: Add tests for unauthenticated access, inactive membership, Analyst and Reviewer permissions, cross-tenant denial, session expiry, and audit events",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "auth",
+        "Estimate": "0.5",
+        "PRD References": "FR-AUTH-01 to FR-AUTH-09",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 10, Architecture Section 27, ADR-006",
+        "Plan Key": "T-3.1.5"
+      }
+    },
+    {
+      "key": "T-3.2.1",
+      "type": "Task",
+      "title": "T-3.2.1: Build sign-in screen with provider actions, synthetic-data notice, loading, callback failure, unauthorized, and session-expiry states",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "0.4",
+        "PRD References": "FR-QUEUE-01 to FR-QUEUE-08, FR-DASH-01 to FR-DASH-03, FR-CASE-01 to FR-CASE-10",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-3.2.1"
+      }
+    },
+    {
+      "key": "T-3.2.2",
+      "type": "Task",
+      "title": "T-3.2.2: Build dashboard summary cards linked to filtered queue states",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "0.4",
+        "PRD References": "FR-QUEUE-01 to FR-QUEUE-08, FR-DASH-01 to FR-DASH-03, FR-CASE-01 to FR-CASE-10",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-3.2.2"
+      }
+    },
+    {
+      "key": "T-3.2.3",
+      "type": "Task",
+      "title": "T-3.2.3: Build server-backed queue with search, filters, sorting, cursor pagination, deadline and status indicators, loading, empty, no-results, and error states",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "0.9",
+        "PRD References": "FR-QUEUE-01 to FR-QUEUE-08, FR-DASH-01 to FR-DASH-03, FR-CASE-01 to FR-CASE-10",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-3.2.3"
+      }
+    },
+    {
+      "key": "T-3.2.4",
+      "type": "Task",
+      "title": "T-3.2.4: Build case workspace with claim, transaction placeholder, timeline area, customer history, deadline, evidence, investigation state, recommendation area, decision controls, and audit timeline",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "0.9",
+        "PRD References": "FR-QUEUE-01 to FR-QUEUE-08, FR-DASH-01 to FR-DASH-03, FR-CASE-01 to FR-CASE-10",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-3.2.4"
+      }
+    },
+    {
+      "key": "T-3.2.5",
+      "type": "Task",
+      "title": "T-3.2.5: Add component tests, semantic structure, keyboard interaction, visible focus, live status regions, responsive stacking, and reduced-motion behaviour",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "0.4",
+        "PRD References": "FR-QUEUE-01 to FR-QUEUE-08, FR-DASH-01 to FR-DASH-03, FR-CASE-01 to FR-CASE-10",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-3.2.5"
+      }
+    },
+    {
+      "key": "T-4.1.1",
+      "type": "Task",
+      "title": "T-4.1.1: Create deterministic Python/PySpark synthetic-data generator for minimum viable dataset and seeded duplicate-debit scenario",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "0.7",
+        "PRD References": "PRD Section 11.6, PRD Section 12, PRD Section 17.1, PRD Section 17.5, PRD Section 18",
+        "Architecture References": "Architecture Section 12, Architecture Section 15, Architecture Section 16, ADR-002, ADR-005",
+        "Plan Key": "T-4.1.1"
+      }
+    },
+    {
+      "key": "T-4.1.2",
+      "type": "Task",
+      "title": "T-4.1.2: Create Unity Catalog schemas and Delta tables for transactions, events, customers, merchants, historical disputes, policies, chunks, and evaluation cases",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "0.6",
+        "PRD References": "PRD Section 11.6, PRD Section 12, PRD Section 17.1, PRD Section 17.5, PRD Section 18",
+        "Architecture References": "Architecture Section 12, Architecture Section 15, Architecture Section 16, ADR-002, ADR-005",
+        "Plan Key": "T-4.1.2"
+      }
+    },
+    {
+      "key": "T-4.1.3",
+      "type": "Task",
+      "title": "T-4.1.3: Normalize, validate, write, and document dataset generation, rerun, and cleanup notebooks or scripts",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "0.5",
+        "PRD References": "PRD Section 11.6, PRD Section 12, PRD Section 17.1, PRD Section 17.5, PRD Section 18",
+        "Architecture References": "Architecture Section 12, Architecture Section 15, Architecture Section 16, ADR-002, ADR-005",
+        "Plan Key": "T-4.1.3"
+      }
+    },
+    {
+      "key": "T-4.1.4",
+      "type": "Task",
+      "title": "T-4.1.4: Implement predefined, parameterized Databricks SQL adapter and tools for transaction, timeline, and customer dispute history",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "0.8",
+        "PRD References": "PRD Section 11.6, PRD Section 12, PRD Section 17.1, PRD Section 17.5, PRD Section 18",
+        "Architecture References": "Architecture Section 12, Architecture Section 15, Architecture Section 16, ADR-002, ADR-005",
+        "Plan Key": "T-4.1.4"
+      }
+    },
+    {
+      "key": "T-4.1.5",
+      "type": "Task",
+      "title": "T-4.1.5: Add schema, tenant, row-limit, chronological ordering, timeout, fixture-adapter, and live smoke tests",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 11.6, PRD Section 12, PRD Section 17.1, PRD Section 17.5, PRD Section 18",
+        "Architecture References": "Architecture Section 12, Architecture Section 15, Architecture Section 16, ADR-002, ADR-005",
+        "Plan Key": "T-4.1.5"
+      }
+    },
+    {
+      "key": "T-4.2.1",
+      "type": "Task",
+      "title": "T-4.2.1: Author or import eight or more synthetic/public policy documents with version, jurisdiction, payment method, dispute reason, effective date, and source type",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "rag",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 12, PRD Section 17.2, PRD Section 18",
+        "Architecture References": "Architecture Section 16, Architecture Section 17, Architecture Section 18, Architecture Section 19, ADR-005, ADR-009",
+        "Plan Key": "T-4.2.1"
+      }
+    },
+    {
+      "key": "T-4.2.2",
+      "type": "Task",
+      "title": "T-4.2.2: Implement semantic-section chunking, deterministic chunk IDs, 400 to 800 token target, bounded overlap, deduplication, and injection labelling",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "rag",
+        "Estimate": "0.5",
+        "PRD References": "PRD Section 12, PRD Section 17.2, PRD Section 18",
+        "Architecture References": "Architecture Section 16, Architecture Section 17, Architecture Section 18, Architecture Section 19, ADR-005, ADR-009",
+        "Plan Key": "T-4.2.2"
+      }
+    },
+    {
+      "key": "T-4.2.3",
+      "type": "Task",
+      "title": "T-4.2.3: Create and synchronize Databricks AI Search Delta Sync policy index with Databricks-managed embeddings",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "rag",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 12, PRD Section 17.2, PRD Section 18",
+        "Architecture References": "Architecture Section 16, Architecture Section 17, Architecture Section 18, Architecture Section 19, ADR-005, ADR-009",
+        "Plan Key": "T-4.2.3"
+      }
+    },
+    {
+      "key": "T-4.2.4",
+      "type": "Task",
+      "title": "T-4.2.4: Implement metadata-filtered hybrid retrieval with topK <= 5, source validation, effective-policy filtering, and citation contract",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "rag",
+        "Estimate": "0.5",
+        "PRD References": "PRD Section 12, PRD Section 17.2, PRD Section 18",
+        "Architecture References": "Architecture Section 16, Architecture Section 17, Architecture Section 18, Architecture Section 19, ADR-005, ADR-009",
+        "Plan Key": "T-4.2.4"
+      }
+    },
+    {
+      "key": "T-4.2.5",
+      "type": "Task",
+      "title": "T-4.2.5: Add relevant, irrelevant, cross-jurisdiction, superseded-policy, missing-policy, and prompt-injection retrieval tests",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "rag",
+        "Estimate": "0.2",
+        "PRD References": "PRD Section 12, PRD Section 17.2, PRD Section 18",
+        "Architecture References": "Architecture Section 16, Architecture Section 17, Architecture Section 18, Architecture Section 19, ADR-005, ADR-009",
+        "Plan Key": "T-4.2.5"
+      }
+    },
+    {
+      "key": "T-5.1.1",
+      "type": "Task",
+      "title": "T-5.1.1: Define typed tool interface, execution context, registry, input/output schemas, provenance envelope, criticality, and access classification",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.5",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 13, PRD Section 14",
+        "Architecture References": "Architecture Section 13, Architecture Section 14, Architecture Section 15, ADR-003, ADR-004, ADR-008",
+        "Plan Key": "T-5.1.1"
+      }
+    },
+    {
+      "key": "T-5.1.2",
+      "type": "Task",
+      "title": "T-5.1.2: Implement get_transaction, get_transaction_timeline, get_customer_dispute_history, retrieve_dispute_policy, and deterministic calculate_resolution_deadline",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.8",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 13, PRD Section 14",
+        "Architecture References": "Architecture Section 13, Architecture Section 14, Architecture Section 15, ADR-003, ADR-004, ADR-008",
+        "Plan Key": "T-5.1.2"
+      }
+    },
+    {
+      "key": "T-5.1.3",
+      "type": "Task",
+      "title": "T-5.1.3: Implement optional find_similar_resolved_cases behind Cut 1 boundary and validated PostgreSQL save_investigation release condition",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.3",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 13, PRD Section 14",
+        "Architecture References": "Architecture Section 13, Architecture Section 14, Architecture Section 15, ADR-003, ADR-004, ADR-008",
+        "Plan Key": "T-5.1.3"
+      }
+    },
+    {
+      "key": "T-5.1.4",
+      "type": "Task",
+      "title": "T-5.1.4: Implement bounded planning loop with mandatory evidence policy, allowlist, maximum 10 calls, duplicate-call detection, timeout, one transient retry, and termination rules",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.9",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 13, PRD Section 14",
+        "Architecture References": "Architecture Section 13, Architecture Section 14, Architecture Section 15, ADR-003, ADR-004, ADR-008",
+        "Plan Key": "T-5.1.4"
+      }
+    },
+    {
+      "key": "T-5.1.5",
+      "type": "Task",
+      "title": "T-5.1.5: Authorize every tool using server-derived tenant, user, role, case, run, and deadline context; record sanitized execution traces",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.5",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 13, PRD Section 14",
+        "Architecture References": "Architecture Section 13, Architecture Section 14, Architecture Section 15, ADR-003, ADR-004, ADR-008",
+        "Plan Key": "T-5.1.5"
+      }
+    },
+    {
+      "key": "T-5.2.1",
+      "type": "Task",
+      "title": "T-5.2.1: Implement investigation creation, idempotency, persisted state transitions, and typed SSE events for run and tool progress",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.6",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 15, PRD Section 16",
+        "Architecture References": "Architecture Section 18, Architecture Section 19, Architecture Section 23, Architecture Section 24, ADR-007, ADR-009",
+        "Plan Key": "T-5.2.1"
+      }
+    },
+    {
+      "key": "T-5.2.2",
+      "type": "Task",
+      "title": "T-5.2.2: Implement versioned system, planning, synthesis, and repair prompts with evidence hierarchy, untrusted-content policy, human authority, and context limits",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.5",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 15, PRD Section 16",
+        "Architecture References": "Architecture Section 18, Architecture Section 19, Architecture Section 23, Architecture Section 24, ADR-007, ADR-009",
+        "Plan Key": "T-5.2.2"
+      }
+    },
+    {
+      "key": "T-5.2.3",
+      "type": "Task",
+      "title": "T-5.2.3: Implement OpenAI Responses adapter for tool planning and structured recommendation synthesis through LlmPort",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.5",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 15, PRD Section 16",
+        "Architecture References": "Architecture Section 18, Architecture Section 19, Architecture Section 23, Architecture Section 24, ADR-007, ADR-009",
+        "Plan Key": "T-5.2.3"
+      }
+    },
+    {
+      "key": "T-5.2.4",
+      "type": "Task",
+      "title": "T-5.2.4: Implement recommendation schema, one repair attempt, citation resolution, fact grounding, amount/date checks, confidence policy, prohibited-claim checks, draft enforcement, and token/cost accounting",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.9",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 15, PRD Section 16",
+        "Architecture References": "Architecture Section 18, Architecture Section 19, Architecture Section 23, Architecture Section 24, ADR-007, ADR-009",
+        "Plan Key": "T-5.2.4"
+      }
+    },
+    {
+      "key": "T-5.2.5",
+      "type": "Task",
+      "title": "T-5.2.5: Persist recommendation and citations transactionally only after validation; expose success, partial enrichment, timeout, missing transaction, missing policy, LLM failure, and invalid-output UI states",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "0.5",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 15, PRD Section 16",
+        "Architecture References": "Architecture Section 18, Architecture Section 19, Architecture Section 23, Architecture Section 24, ADR-007, ADR-009",
+        "Plan Key": "T-5.2.5"
+      }
+    },
+    {
+      "key": "T-6.1.1",
+      "type": "Task",
+      "title": "T-6.1.1: Implement decision command schemas, capability checks, allowed state transitions, expected case version, and action-specific validation",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "0.5",
+        "PRD References": "FR-REC-01 to FR-REC-08, FR-AUDIT-01 to FR-AUDIT-05",
+        "Architecture References": "Architecture Section 20, Architecture Section 22, Architecture Section 23",
+        "Plan Key": "T-6.1.1"
+      }
+    },
+    {
+      "key": "T-6.1.2",
+      "type": "Task",
+      "title": "T-6.1.2: Persist human decision, case transition, recommendation status, and audit event in one transaction",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "0.5",
+        "PRD References": "FR-REC-01 to FR-REC-08, FR-AUDIT-01 to FR-AUDIT-05",
+        "Architecture References": "Architecture Section 20, Architecture Section 22, Architecture Section 23",
+        "Plan Key": "T-6.1.2"
+      }
+    },
+    {
+      "key": "T-6.1.3",
+      "type": "Task",
+      "title": "T-6.1.3: Build accessible accept, override, evidence request, and escalation controls; require reason for override and escalation",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "0.6",
+        "PRD References": "FR-REC-01 to FR-REC-08, FR-AUDIT-01 to FR-AUDIT-05",
+        "Architecture References": "Architecture Section 20, Architecture Section 22, Architecture Section 23",
+        "Plan Key": "T-6.1.3"
+      }
+    },
+    {
+      "key": "T-6.1.4",
+      "type": "Task",
+      "title": "T-6.1.4: Display preserved AI draft, human decision, actor, role, reason, state transition, timestamp, and audit history",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "0.4",
+        "PRD References": "FR-REC-01 to FR-REC-08, FR-AUDIT-01 to FR-AUDIT-05",
+        "Architecture References": "Architecture Section 20, Architecture Section 22, Architecture Section 23",
+        "Plan Key": "T-6.1.4"
+      }
+    },
+    {
+      "key": "T-6.2.1",
+      "type": "Task",
+      "title": "T-6.2.1: Add reviewer-only escalated queue, trace visibility, evaluation visibility, and review details",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "cut1",
+        "Increment": "C",
+        "Priority": "P1",
+        "Area": "ui",
+        "Estimate": "0.3",
+        "PRD References": "FR-REC-01 to FR-REC-08",
+        "Architecture References": "Architecture Section 20, Architecture Section 22",
+        "Plan Key": "T-6.2.1"
+      }
+    },
+    {
+      "key": "T-6.2.2",
+      "type": "Task",
+      "title": "T-6.2.2: Add approve and basic return action, with detailed return workflow isolated for Cut 1",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "cut1",
+        "Increment": "C",
+        "Priority": "P1",
+        "Area": "ui",
+        "Estimate": "0.2",
+        "PRD References": "FR-REC-01 to FR-REC-08",
+        "Architecture References": "Architecture Section 20, Architecture Section 22",
+        "Plan Key": "T-6.2.2"
+      }
+    },
+    {
+      "key": "T-7.1.1",
+      "type": "Task",
+      "title": "T-7.1.1: Define versioned golden evaluation schema and create at least 15 cases covering required tools, policy metadata, recommendation category, escalation, citations, prohibited claims, deadlines, failures, and prompt injection",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "0.7",
+        "PRD References": "FR-EVAL-01 to FR-EVAL-07, PRD Section 15, PRD Section 21, PRD Section 24, PRD Section 29",
+        "Architecture References": "Architecture Section 21, Architecture Section 24, Architecture Section 25, Architecture Section 26",
+        "Plan Key": "T-7.1.1"
+      }
+    },
+    {
+      "key": "T-7.1.2",
+      "type": "Task",
+      "title": "T-7.1.2: Implement deterministic scorers for tool selection, arguments, deadline, citations, schema validity, escalation, unsupported claims, latency, tokens, cost, and call efficiency",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "0.5",
+        "PRD References": "FR-EVAL-01 to FR-EVAL-07, PRD Section 15, PRD Section 21, PRD Section 24, PRD Section 29",
+        "Architecture References": "Architecture Section 21, Architecture Section 24, Architecture Section 25, Architecture Section 26",
+        "Plan Key": "T-7.1.2"
+      }
+    },
+    {
+      "key": "T-7.1.3",
+      "type": "Task",
+      "title": "T-7.1.3: Implement evaluation runner with deterministic adapters, optional live mode, dataset version, prompt version, model ID, per-case results, and failure categories",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "0.4",
+        "PRD References": "FR-EVAL-01 to FR-EVAL-07, PRD Section 15, PRD Section 21, PRD Section 24, PRD Section 29",
+        "Architecture References": "Architecture Section 21, Architecture Section 24, Architecture Section 25, Architecture Section 26",
+        "Plan Key": "T-7.1.3"
+      }
+    },
+    {
+      "key": "T-7.1.4",
+      "type": "Task",
+      "title": "T-7.1.4: Build Reviewer evaluation dashboard with overall pass rate, key metrics, failed categories, per-case inspection, tokens, latency, and cost; log to MLflow when available with PostgreSQL fallback",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "0.4",
+        "PRD References": "FR-EVAL-01 to FR-EVAL-07, PRD Section 15, PRD Section 21, PRD Section 24, PRD Section 29",
+        "Architecture References": "Architecture Section 21, Architecture Section 24, Architecture Section 25, Architecture Section 26",
+        "Plan Key": "T-7.1.4"
+      }
+    },
+    {
+      "key": "T-7.2.1",
+      "type": "Task",
+      "title": "T-7.2.1: Complete unit coverage for deadline, schemas, citation/grounding, confidence, capabilities, tenant policy, state transitions, idempotency, cost, injection handling, and context budget",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "0.3",
+        "PRD References": "PRD Section 21, PRD Section 24",
+        "Architecture References": "Architecture Section 26, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-7.2.1"
+      }
+    },
+    {
+      "key": "T-7.2.2",
+      "type": "Task",
+      "title": "T-7.2.2: Complete integration coverage for Prisma queries, active-run uniqueness, recommendation persistence, decisions, audit, and controlled vendor adapter responses",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "0.3",
+        "PRD References": "PRD Section 21, PRD Section 24",
+        "Architecture References": "Architecture Section 26, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-7.2.2"
+      }
+    },
+    {
+      "key": "T-7.2.3",
+      "type": "Task",
+      "title": "T-7.2.3: Add Playwright critical flow for test sign-in, queue, case, investigation, citations, accept/override/escalate, audit, evaluation dashboard, unauthorized route, and cross-tenant denial",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 21, PRD Section 24",
+        "Architecture References": "Architecture Section 26, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-7.2.3"
+      }
+    },
+    {
+      "key": "T-7.2.4",
+      "type": "Task",
+      "title": "T-7.2.4: Add console/page-error guard, trace/video/screenshots, accessibility scanner, keyboard walkthrough, focus review, responsive review, and reduced-motion check",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "0.3",
+        "PRD References": "PRD Section 21, PRD Section 24",
+        "Architecture References": "Architecture Section 26, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-7.2.4"
+      }
+    },
+    {
+      "key": "T-7.2.5",
+      "type": "Task",
+      "title": "T-7.2.5: Add bounded query-performance evidence, EXPLAIN ANALYZE note, secrets/dependency review, timeout/retry checks, and failure-state verification",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "0.2",
+        "PRD References": "PRD Section 21, PRD Section 24",
+        "Architecture References": "Architecture Section 26, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "T-7.2.5"
+      }
+    },
+    {
+      "key": "T-8.1.1",
+      "type": "Task",
+      "title": "T-8.1.1: Finalize GitHub Actions for quality, E2E, plan/agent validation, and commit signatures with stable required job names and least privilege",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "0.3",
+        "PRD References": "PRD Section 25, PRD Section 26, PRD Section 34, PRD Section 35",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "T-8.1.1"
+      }
+    },
+    {
+      "key": "T-8.1.2",
+      "type": "Task",
+      "title": "T-8.1.2: Apply production migration and environment configuration, deploy Vercel production, and verify Databricks/OpenAI/PostgreSQL reachability",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "0.3",
+        "PRD References": "PRD Section 25, PRD Section 26, PRD Section 34, PRD Section 35",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "T-8.1.2"
+      }
+    },
+    {
+      "key": "T-8.1.3",
+      "type": "Task",
+      "title": "T-8.1.3: Complete README, setup, environment, Databricks, data generation, migration, evaluation, test, deployment, security, known limitations, architecture, and demo instructions",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "0.4",
+        "PRD References": "PRD Section 25, PRD Section 26, PRD Section 34, PRD Section 35",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "T-8.1.3"
+      }
+    },
+    {
+      "key": "T-8.1.4",
+      "type": "Task",
+      "title": "T-8.1.4: Complete traceability, release acceptance, runbook, release notes, screenshots, demo seed reset, and rollback procedure",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "0.3",
+        "PRD References": "PRD Section 25, PRD Section 26, PRD Section 34, PRD Section 35",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "T-8.1.4"
+      }
+    },
+    {
+      "key": "T-8.1.5",
+      "type": "Task",
+      "title": "T-8.1.5: Run production critical E2E, open staging to main release PR, verify signatures and evidence, merge, tag signed v0.1.0, create GitHub Release, and synchronize main back to staging",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Task",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "0.2",
+        "PRD References": "PRD Section 25, PRD Section 26, PRD Section 34, PRD Section 35",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "T-8.1.5"
+      }
+    },
+    {
+      "key": "US-0.1",
+      "type": "Story",
+      "title": "US-0.1: Approve baseline and bootstrap delivery controls",
+      "desiredStatus": "In Progress",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "2",
+        "PRD References": "",
+        "Architecture References": "Architecture Section 30, Architecture Section 31, Architecture Section 33, Architecture Section 37",
+        "Plan Key": "US-0.1"
+      }
+    },
+    {
+      "key": "US-1.1",
+      "type": "Story",
+      "title": "US-1.1: Validate required providers and credentials",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "foundation",
+        "Estimate": "2.5",
+        "PRD References": "PRD Section 18, PRD Section 19, PRD Section 21, PRD Section 27, PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 4, Architecture Section 12, Architecture Section 13, Architecture Section 31, Architecture Section 32, ADR-002, ADR-003, ADR-005, ADR-006",
+        "Plan Key": "US-1.1"
+      }
+    },
+    {
+      "key": "US-1.2",
+      "type": "Story",
+      "title": "US-1.2: Deploy the application walking skeleton",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "A",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "1.5",
+        "PRD References": "PRD Section 30, PRD Section 31",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "US-1.2"
+      }
+    },
+    {
+      "key": "US-2.1",
+      "type": "Story",
+      "title": "US-2.1: Implement operational schema, migrations, and seed data",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "2",
+        "PRD References": "PRD Section 9, PRD Section 11.2, PRD Section 11.3, PRD Section 11.4, PRD Section 11.9, PRD Section 22",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11, Architecture Section 22, Architecture Section 23, ADR-001, ADR-002",
+        "Plan Key": "US-2.1"
+      }
+    },
+    {
+      "key": "US-2.2",
+      "type": "Story",
+      "title": "US-2.2: Implement typed case and workflow application services",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "api",
+        "Estimate": "2",
+        "PRD References": "PRD Section 11.2, PRD Section 17.4, PRD Section 19",
+        "Architecture References": "Architecture Section 9, Architecture Section 10, Architecture Section 11",
+        "Plan Key": "US-2.2"
+      }
+    },
+    {
+      "key": "US-3.1",
+      "type": "Story",
+      "title": "US-3.1: Deliver federated authentication, membership, RBAC, and route protection",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "auth",
+        "Estimate": "3",
+        "PRD References": "FR-AUTH-01 to FR-AUTH-09",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 10, Architecture Section 27, ADR-006",
+        "Plan Key": "US-3.1"
+      }
+    },
+    {
+      "key": "US-3.2",
+      "type": "Story",
+      "title": "US-3.2: Deliver sign-in, dashboard, queue, and case workspace",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "3",
+        "PRD References": "FR-QUEUE-01 to FR-QUEUE-08, FR-DASH-01 to FR-DASH-03, FR-CASE-01 to FR-CASE-10",
+        "Architecture References": "Architecture Section 8, Architecture Section 9, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "US-3.2"
+      }
+    },
+    {
+      "key": "US-4.1",
+      "type": "Story",
+      "title": "US-4.1: Build reproducible synthetic analytical data and SQL tools",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "data",
+        "Estimate": "3",
+        "PRD References": "PRD Section 11.6, PRD Section 12, PRD Section 17.1, PRD Section 17.5, PRD Section 18",
+        "Architecture References": "Architecture Section 12, Architecture Section 15, Architecture Section 16, ADR-002, ADR-005",
+        "Plan Key": "US-4.1"
+      }
+    },
+    {
+      "key": "US-4.2",
+      "type": "Story",
+      "title": "US-4.2: Build policy ingestion, AI Search retrieval, and citation sources",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "rag",
+        "Estimate": "2",
+        "PRD References": "PRD Section 12, PRD Section 17.2, PRD Section 18",
+        "Architecture References": "Architecture Section 16, Architecture Section 17, Architecture Section 18, Architecture Section 19, ADR-005, ADR-009",
+        "Plan Key": "US-4.2"
+      }
+    },
+    {
+      "key": "US-5.1",
+      "type": "Story",
+      "title": "US-5.1: Implement typed tools, authorization, and bounded orchestration",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "3",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 13, PRD Section 14",
+        "Architecture References": "Architecture Section 13, Architecture Section 14, Architecture Section 15, ADR-003, ADR-004, ADR-008",
+        "Plan Key": "US-5.1"
+      }
+    },
+    {
+      "key": "US-5.2",
+      "type": "Story",
+      "title": "US-5.2: Stream progress and persist only validated recommendations",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "B",
+        "Priority": "P0",
+        "Area": "ai",
+        "Estimate": "3",
+        "PRD References": "FR-AI-01 to FR-AI-12, PRD Section 15, PRD Section 16",
+        "Architecture References": "Architecture Section 18, Architecture Section 19, Architecture Section 23, Architecture Section 24, ADR-007, ADR-009",
+        "Plan Key": "US-5.2"
+      }
+    },
+    {
+      "key": "US-6.1",
+      "type": "Story",
+      "title": "US-6.1: Deliver analyst decisions and immutable audit history",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "ui",
+        "Estimate": "2",
+        "PRD References": "FR-REC-01 to FR-REC-08, FR-AUDIT-01 to FR-AUDIT-05",
+        "Architecture References": "Architecture Section 20, Architecture Section 22, Architecture Section 23",
+        "Plan Key": "US-6.1"
+      }
+    },
+    {
+      "key": "US-6.2",
+      "type": "Story",
+      "title": "US-6.2: Deliver reviewer visibility and basic review action",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "cut1",
+        "Increment": "C",
+        "Priority": "P1",
+        "Area": "ui",
+        "Estimate": "0.5",
+        "PRD References": "FR-REC-01 to FR-REC-08",
+        "Architecture References": "Architecture Section 20, Architecture Section 22",
+        "Plan Key": "US-6.2"
+      }
+    },
+    {
+      "key": "US-7.1",
+      "type": "Story",
+      "title": "US-7.1: Build golden evaluation dataset, runner, and dashboard",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "C",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "2",
+        "PRD References": "FR-EVAL-01 to FR-EVAL-07, PRD Section 15, PRD Section 21, PRD Section 24, PRD Section 29",
+        "Architecture References": "Architecture Section 21, Architecture Section 24, Architecture Section 25, Architecture Section 26",
+        "Plan Key": "US-7.1"
+      }
+    },
+    {
+      "key": "US-7.2",
+      "type": "Story",
+      "title": "US-7.2: Complete quality, security, accessibility, and performance hardening",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "quality",
+        "Estimate": "1.5",
+        "PRD References": "PRD Section 21, PRD Section 24",
+        "Architecture References": "Architecture Section 26, Architecture Section 27, Architecture Section 28",
+        "Plan Key": "US-7.2"
+      }
+    },
+    {
+      "key": "US-8.1",
+      "type": "Story",
+      "title": "US-8.1: Release DisputeLens AI v0.1.0",
+      "desiredStatus": "Backlog",
+      "action": "update",
+      "fields": {
+        "Work Type": "Story",
+        "Scope": "mandatory",
+        "Increment": "D",
+        "Priority": "P0",
+        "Area": "deployment",
+        "Estimate": "1.5",
+        "PRD References": "PRD Section 25, PRD Section 26, PRD Section 34, PRD Section 35",
+        "Architecture References": "Architecture Section 29, Architecture Section 30, Architecture Section 31, Architecture Section 32",
+        "Plan Key": "US-8.1"
+      }
+    }
+  ],
+  "warnings": [
+    "sub-issue linkage recorded in issue bodies; enable the sub-issues API to nest natively"
+  ]
+}

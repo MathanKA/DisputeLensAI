@@ -1,5 +1,12 @@
 # Final recommendation: **DisputeLens AI**
 
+**Document type:** Product Vision
+**Version:** 1.0
+**Status:** Approved baseline (Frozen Source of Truth)
+**Date:** July 16, 2026
+**Authority:** Source of Truth for DisputeLens AI product identity and never-cut intent
+**Canonical path:** `docs/DisputeLens_AI_Vision_v1.0.md`
+
 > **An AI transaction-dispute investigation workspace for fintech support and operations teams.**
 
 An analyst signs in, opens a synthetic card or UPI dispute, and asks the AI to investigate. The agent retrieves transaction evidence, checks customer history, searches applicable dispute policies, calculates deadlines and produces a cited recommendation for human approval.

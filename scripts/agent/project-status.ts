@@ -64,7 +64,11 @@ function ghGraphql<T>(query: string, variables: Record<string, string | number>)
       args.push("-f", `${key}=${value}`);
     }
   }
-  const out = execFileSync("gh", args, { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
+  const out = execFileSync("gh", args, {
+    encoding: "utf8",
+    maxBuffer: 64 * 1024 * 1024,
+    stdio: ["ignore", "pipe", "pipe"],
+  });
   const parsed = JSON.parse(out);
   if (parsed.errors) {
     throw new Error(`GraphQL error: ${JSON.stringify(parsed.errors)}`);
@@ -78,20 +82,40 @@ interface ProjectNode {
   number: number;
 }
 
-function findProject(ownerLogin: string, title: string): ProjectNode {
-  const query = `query($login:String!){
-    user(login:$login){ projectsV2(first:100){ nodes{ id title number } } }
-    organization(login:$login){ projectsV2(first:100){ nodes{ id title number } } }
-  }`;
-  const data = ghGraphql<{
-    user: { projectsV2: { nodes: ProjectNode[] } } | null;
-    organization: { projectsV2: { nodes: ProjectNode[] } } | null;
-  }>(query, { login: ownerLogin });
+function ghGraphqlQuiet<T>(query: string, variables: Record<string, string | number>): T | null {
+  try {
+    return ghGraphql<T>(query, variables);
+  } catch {
+    return null;
+  }
+}
 
-  const nodes = [
-    ...(data.user?.projectsV2?.nodes ?? []),
-    ...(data.organization?.projectsV2?.nodes ?? []),
-  ];
+function findProject(ownerLogin: string, title: string): ProjectNode {
+  const nodes: ProjectNode[] = [];
+
+  const userData = ghGraphqlQuiet<{
+    user: { projectsV2: { nodes: ProjectNode[] } } | null;
+  }>(
+    `query($login:String!){
+      user(login:$login){ projectsV2(first:100){ nodes{ id title number } } }
+    }`,
+    { login: ownerLogin },
+  );
+  nodes.push(...(userData?.user?.projectsV2?.nodes ?? []));
+
+  // Only probe organization if the user lookup returned nothing.
+  if (nodes.length === 0) {
+    const orgData = ghGraphqlQuiet<{
+      organization: { projectsV2: { nodes: ProjectNode[] } } | null;
+    }>(
+      `query($login:String!){
+        organization(login:$login){ projectsV2(first:100){ nodes{ id title number } } }
+      }`,
+      { login: ownerLogin },
+    );
+    nodes.push(...(orgData?.organization?.projectsV2?.nodes ?? []));
+  }
+
   const match = nodes.find((n) => n.title === title);
   if (!match) {
     throw new Error(
